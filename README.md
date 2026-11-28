@@ -1,5 +1,16 @@
 # Debian Security Advisories (DSA & DLA) - for the last 14 days
 
+**2026-11-28** - **[DLA-4949-1](https://security-tracker.debian.org/tracker/DLA-4949-1)** - chromium
+
+**CVE(s) :**
+- **[CVE-2026-134401](https://www.cve.org/CVERecord?id=CVE-2026-134401)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** bookworm
+ **Package Version :** chromium 156.0.8078.114-1~deb12u1
+ **Type :** DLA
+
+------------------------------
+
 **2026-11-28** - **[DLA-4946-1](https://security-tracker.debian.org/tracker/DLA-4946-1)** - libzstd
 
 **CVE(s) :**
