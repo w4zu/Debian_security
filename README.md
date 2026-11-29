@@ -1,5 +1,18 @@
 # Debian Security Advisories (DSA & DLA) - for the last 14 days
 
+**2026-11-29** - **[DLA-4951-1](https://security-tracker.debian.org/tracker/DLA-4951-1)** - zlib
+
+**CVE(s) :**
+- **[CVE-2026-27171](https://www.cve.org/CVERecord?id=CVE-2026-27171)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-85091](https://www.cve.org/CVERecord?id=CVE-2026-85091)** : 🔥 **Severity: High** (Score: 8.3)
+
+**Debian Version :** bookworm
+ **Package Version :** zlib 1:1.2.13.dfsg-1+deb12u1
+ **Type :** DLA
+
+------------------------------
+
 **2026-11-29** - **[DLA-4950-1](https://security-tracker.debian.org/tracker/DLA-4950-1)** - ruby-rmagick
 
 **CVE(s) :**
