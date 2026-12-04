@@ -1,5 +1,43 @@
 # Debian Security Advisories (DSA & DLA) - for the last 14 days
 
+**2026-12-04** - **[DLA-4965-1](https://security-tracker.debian.org/tracker/DLA-4965-1)** - opensc
+
+**CVE(s) :**
+- **[CVE-2025-13763](https://www.cve.org/CVERecord?id=CVE-2025-13763)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2025-49010](https://www.cve.org/CVERecord?id=CVE-2025-49010)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2025-66037](https://www.cve.org/CVERecord?id=CVE-2025-66037)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2025-66215](https://www.cve.org/CVERecord?id=CVE-2025-66215)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-10275](https://www.cve.org/CVERecord?id=CVE-2026-10275)** : 🟠 **Severity: Medium** (Score: 2.3)
+
+- **[CVE-2026-103531](https://www.cve.org/CVERecord?id=CVE-2026-103531)** : 🟠 **Severity: Medium** (Score: 5.1)
+
+**Debian Version :** bookworm
+ **Package Version :** opensc 0.23.0-0.3+deb12u3
+ **Type :** DLA
+
+------------------------------
+
+**2026-12-04** - **[DLA-4964-1](https://security-tracker.debian.org/tracker/DLA-4964-1)** - tiff
+
+**CVE(s) :**
+- **[CVE-2024-13978](https://www.cve.org/CVERecord?id=CVE-2024-13978)** : 🟠 **Severity: Medium** (Score: 2)
+
+- **[CVE-2026-12912](https://www.cve.org/CVERecord?id=CVE-2026-12912)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-18495](https://www.cve.org/CVERecord?id=CVE-2026-18495)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-52490](https://www.cve.org/CVERecord?id=CVE-2026-52490)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** bookworm
+ **Package Version :** tiff 4.5.0-6+deb12u5
+ **Type :** DLA
+
+------------------------------
+
 **2026-12-04** - **[DSA-6682-1](https://security-tracker.debian.org/tracker/DSA-6682-1)** - openssl
 
 **CVE(s) :**
