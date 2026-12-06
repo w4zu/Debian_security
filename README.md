@@ -1,5 +1,16 @@
 # Debian Security Advisories (DSA & DLA) - for the last 14 days
 
+**2026-12-06** - **[DSA-6687-1](https://security-tracker.debian.org/tracker/DSA-6687-1)** - corosync-qdevice
+
+**CVE(s) :**
+- **[CVE-2026-137818](https://www.cve.org/CVERecord?id=CVE-2026-137818)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** trixie
+ **Package Version :** corosync-qdevice 3.0.3-2+deb13u1
+ **Type :** DSA
+
+------------------------------
+
 **2026-12-05** - **[DLA-4969-1](https://security-tracker.debian.org/tracker/DLA-4969-1)** - freerdp2
 
 **CVE(s) :**
