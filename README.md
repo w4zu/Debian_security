@@ -1,5 +1,26 @@
 # Debian Security Advisories (DSA & DLA) - for the last 14 days
 
+**2026-12-09** - **[DSA-6694-1](https://security-tracker.debian.org/tracker/DSA-6694-1)** - pgbouncer
+
+**CVE(s) :**
+- **[CVE-2026-6668](https://www.cve.org/CVERecord?id=CVE-2026-6668)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-6669](https://www.cve.org/CVERecord?id=CVE-2026-6669)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-19888](https://www.cve.org/CVERecord?id=CVE-2026-19888)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-107348](https://www.cve.org/CVERecord?id=CVE-2026-107348)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-107349](https://www.cve.org/CVERecord?id=CVE-2026-107349)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-107350](https://www.cve.org/CVERecord?id=CVE-2026-107350)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** trixie
+ **Package Version :** pgbouncer 1.24.1-1+deb13u3
+ **Type :** DSA
+
+------------------------------
+
 **2026-12-08** - **[DLA-4976-1](https://security-tracker.debian.org/tracker/DLA-4976-1)** - util-linux
 
 **CVE(s) :**
