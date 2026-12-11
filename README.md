@@ -1,5 +1,27 @@
 # Debian Security Advisories (DSA & DLA) - for the last 14 days
 
+**2026-12-10** - **[DLA-4981-1](https://security-tracker.debian.org/tracker/DLA-4981-1)** - opensaml
+
+**CVE(s) :**
+- **[CVE-2026-145755](https://www.cve.org/CVERecord?id=CVE-2026-145755)** : 🔥 **Severity: High** (Score: 9.1)
+
+**Debian Version :** bookworm
+ **Package Version :** opensaml 3.2.1-3+deb12u2
+ **Type :** DLA
+
+------------------------------
+
+**2026-12-10** - **[DLA-4980-1](https://security-tracker.debian.org/tracker/DLA-4980-1)** - exim4
+
+**CVE(s) :**
+- **[CVE-2026-141382](https://www.cve.org/CVERecord?id=CVE-2026-141382)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** bookworm
+ **Package Version :** exim4 4.96-15+deb12u12
+ **Type :** DLA
+
+------------------------------
+
 **2026-12-10** - **[DLA-4979-1](https://security-tracker.debian.org/tracker/DLA-4979-1)** - firefox-esr
 
 **CVE(s) :**
@@ -249,6 +271,124 @@
 **Debian Version :** bookworm
  **Package Version :** apache2 2.4.72-1~deb12u1
  **Type :** DLA
+
+------------------------------
+
+**2026-12-10** - **[DSA-6705-1](https://security-tracker.debian.org/tracker/DSA-6705-1)** - chromium
+
+**CVE(s) :**
+- **[CVE-2026-141683](https://www.cve.org/CVERecord?id=CVE-2026-141683)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-141685](https://www.cve.org/CVERecord?id=CVE-2026-141685)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-141692](https://www.cve.org/CVERecord?id=CVE-2026-141692)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-141717](https://www.cve.org/CVERecord?id=CVE-2026-141717)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-141724](https://www.cve.org/CVERecord?id=CVE-2026-141724)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-141752](https://www.cve.org/CVERecord?id=CVE-2026-141752)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-141765](https://www.cve.org/CVERecord?id=CVE-2026-141765)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-141770](https://www.cve.org/CVERecord?id=CVE-2026-141770)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-141830](https://www.cve.org/CVERecord?id=CVE-2026-141830)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-141875](https://www.cve.org/CVERecord?id=CVE-2026-141875)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-147890](https://www.cve.org/CVERecord?id=CVE-2026-147890)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-147903](https://www.cve.org/CVERecord?id=CVE-2026-147903)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-147911](https://www.cve.org/CVERecord?id=CVE-2026-147911)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-147930](https://www.cve.org/CVERecord?id=CVE-2026-147930)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-147931](https://www.cve.org/CVERecord?id=CVE-2026-147931)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-147966](https://www.cve.org/CVERecord?id=CVE-2026-147966)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-147984](https://www.cve.org/CVERecord?id=CVE-2026-147984)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-147989](https://www.cve.org/CVERecord?id=CVE-2026-147989)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-147996](https://www.cve.org/CVERecord?id=CVE-2026-147996)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-148024](https://www.cve.org/CVERecord?id=CVE-2026-148024)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-148026](https://www.cve.org/CVERecord?id=CVE-2026-148026)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-148052](https://www.cve.org/CVERecord?id=CVE-2026-148052)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-148062](https://www.cve.org/CVERecord?id=CVE-2026-148062)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-148066](https://www.cve.org/CVERecord?id=CVE-2026-148066)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-148088](https://www.cve.org/CVERecord?id=CVE-2026-148088)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** trixie
+ **Package Version :** chromium 156.0.8078.149-1~deb13u1
+ **Type :** DSA
+
+------------------------------
+
+**2026-12-10** - **[DSA-6704-1](https://security-tracker.debian.org/tracker/DSA-6704-1)** - nsd
+
+**CVE(s) :**
+- **[CVE-2026-12490](https://www.cve.org/CVERecord?id=CVE-2026-12490)** : 🔥 **Severity: High** (Score: 8.2)
+
+- **[CVE-2026-18664](https://www.cve.org/CVERecord?id=CVE-2026-18664)** : 🔥 **Severity: High** (Score: 8.2)
+
+- **[CVE-2026-18916](https://www.cve.org/CVERecord?id=CVE-2026-18916)** : 🟠 **Severity: Medium** (Score: 6.9)
+
+- **[CVE-2026-19401](https://www.cve.org/CVERecord?id=CVE-2026-19401)** : 🔥 **Severity: High** (Score: 8.2)
+
+- **[CVE-2026-19538](https://www.cve.org/CVERecord?id=CVE-2026-19538)** : 🔥 **Severity: High** (Score: 8.2)
+
+- **[CVE-2026-101337](https://www.cve.org/CVERecord?id=CVE-2026-101337)** : 🔥 **Severity: High** (Score: 8.7)
+
+- **[CVE-2026-101338](https://www.cve.org/CVERecord?id=CVE-2026-101338)** : 🔥 **Severity: High** (Score: 8.7)
+
+- **[CVE-2026-101339](https://www.cve.org/CVERecord?id=CVE-2026-101339)** : 🔥 **Severity: High** (Score: 8.7)
+
+- **[CVE-2026-101341](https://www.cve.org/CVERecord?id=CVE-2026-101341)** : 🔥 **Severity: High** (Score: 8.7)
+
+**Debian Version :** trixie
+ **Package Version :** nsd 4.12.0-1+deb13u1
+ **Type :** DSA
+
+------------------------------
+
+**2026-12-10** - **[DSA-6703-1](https://security-tracker.debian.org/tracker/DSA-6703-1)** - emacs
+
+**CVE(s) :**
+- **[CVE-2026-77219](https://www.cve.org/CVERecord?id=CVE-2026-77219)** : 🟠 **Severity: Medium** (Score: 6.9)
+
+- **[CVE-2026-79992](https://www.cve.org/CVERecord?id=CVE-2026-79992)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** trixie
+ **Package Version :** emacs 1:30.1+1-6+deb13u2
+ **Type :** DSA
+
+------------------------------
+
+**2026-12-10** - **[DSA-6701-1](https://security-tracker.debian.org/tracker/DSA-6701-1)** - samba
+
+**CVE(s) :**
+- **[CVE-2026-110538](https://www.cve.org/CVERecord?id=CVE-2026-110538)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-120378](https://www.cve.org/CVERecord?id=CVE-2026-120378)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-120972](https://www.cve.org/CVERecord?id=CVE-2026-120972)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-126983](https://www.cve.org/CVERecord?id=CVE-2026-126983)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-135111](https://www.cve.org/CVERecord?id=CVE-2026-135111)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** trixie
+ **Package Version :** samba 2:4.22.11+dfsg-0+deb13u2
+ **Type :** DSA
 
 ------------------------------
 
@@ -9020,181 +9160,6 @@
 **Debian Version :** bookworm
  **Package Version :** libzstd 1.5.4+dfsg2-5+deb12u1
  **Type :** DLA
-
-------------------------------
-
-**2026-11-27** - **[DLA-4947-1](https://security-tracker.debian.org/tracker/DLA-4947-1)** - poetry
-
-**CVE(s) :**
-- **[CVE-2026-41140](https://www.cve.org/CVERecord?id=CVE-2026-41140)** : 🟠 **Severity: Medium** (Score: 0.6)
-
-**Debian Version :** bookworm
- **Package Version :** poetry 1.3.2+dfsg-3+deb12u1
- **Type :** DLA
-
-------------------------------
-
-**2026-11-27** - **[DLA-4945-1](https://security-tracker.debian.org/tracker/DLA-4945-1)** - patch
-
-**CVE(s) :**
-- **[CVE-2026-115207](https://www.cve.org/CVERecord?id=CVE-2026-115207)** : **Severity: Unknown** (Score: N/A)
-
-**Debian Version :** bookworm
- **Package Version :** patch 2.7.6-7+deb12u1
- **Type :** DLA
-
-------------------------------
-
-**2026-11-27** - **[DLA-4944-1](https://security-tracker.debian.org/tracker/DLA-4944-1)** - request-tracker5
-
-**CVE(s) :**
-- **[CVE-2026-105454](https://www.cve.org/CVERecord?id=CVE-2026-105454)** : 🟠 **Severity: Medium** (Score: 5.3)
-
-- **[CVE-2026-108270](https://www.cve.org/CVERecord?id=CVE-2026-108270)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-108271](https://www.cve.org/CVERecord?id=CVE-2026-108271)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-108272](https://www.cve.org/CVERecord?id=CVE-2026-108272)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-108273](https://www.cve.org/CVERecord?id=CVE-2026-108273)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-108274](https://www.cve.org/CVERecord?id=CVE-2026-108274)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-108275](https://www.cve.org/CVERecord?id=CVE-2026-108275)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-108276](https://www.cve.org/CVERecord?id=CVE-2026-108276)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-108277](https://www.cve.org/CVERecord?id=CVE-2026-108277)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-108278](https://www.cve.org/CVERecord?id=CVE-2026-108278)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-108280](https://www.cve.org/CVERecord?id=CVE-2026-108280)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-108281](https://www.cve.org/CVERecord?id=CVE-2026-108281)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-108282](https://www.cve.org/CVERecord?id=CVE-2026-108282)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-108342](https://www.cve.org/CVERecord?id=CVE-2026-108342)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-108343](https://www.cve.org/CVERecord?id=CVE-2026-108343)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-108344](https://www.cve.org/CVERecord?id=CVE-2026-108344)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-108346](https://www.cve.org/CVERecord?id=CVE-2026-108346)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-108347](https://www.cve.org/CVERecord?id=CVE-2026-108347)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-108348](https://www.cve.org/CVERecord?id=CVE-2026-108348)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-108349](https://www.cve.org/CVERecord?id=CVE-2026-108349)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-108350](https://www.cve.org/CVERecord?id=CVE-2026-108350)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-108351](https://www.cve.org/CVERecord?id=CVE-2026-108351)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-108352](https://www.cve.org/CVERecord?id=CVE-2026-108352)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-108353](https://www.cve.org/CVERecord?id=CVE-2026-108353)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-108363](https://www.cve.org/CVERecord?id=CVE-2026-108363)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-108365](https://www.cve.org/CVERecord?id=CVE-2026-108365)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-108371](https://www.cve.org/CVERecord?id=CVE-2026-108371)** : **Severity: Unknown** (Score: N/A)
-
-**Debian Version :** bookworm
- **Package Version :** request-tracker5 5.0.3+dfsg-3~deb12u7
- **Type :** DLA
-
-------------------------------
-
-**2026-11-27** - **[DLA-4942-1](https://security-tracker.debian.org/tracker/DLA-4942-1)** - linux
-
-**CVE(s) :**
-- **[CVE-2026-99362](https://www.cve.org/CVERecord?id=CVE-2026-99362)** : **Severity: Unknown** (Score: N/A)
-
-**Debian Version :** bookworm
- **Package Version :** linux 6.1.192-3
- **Type :** DLA
-
-------------------------------
-
-**2026-11-27** - **[DLA-4941-1](https://security-tracker.debian.org/tracker/DLA-4941-1)** - pam
-
-**CVE(s) :**
-- **[CVE-2024-22365](https://www.cve.org/CVERecord?id=CVE-2024-22365)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2025-6020](https://www.cve.org/CVERecord?id=CVE-2025-6020)** : **Severity: Unknown** (Score: N/A)
-
-**Debian Version :** bookworm
- **Package Version :** pam 1.5.2-6+deb12u3
- **Type :** DLA
-
-------------------------------
-
-**2026-11-27** - **[DSA-6667-1](https://security-tracker.debian.org/tracker/DSA-6667-1)** - chromium
-
-**CVE(s) :**
-- **[CVE-2026-134401](https://www.cve.org/CVERecord?id=CVE-2026-134401)** : **Severity: Unknown** (Score: N/A)
-
-**Debian Version :** trixie
- **Package Version :** chromium 156.0.8078.114-1~deb13u1
- **Type :** DSA
-
-------------------------------
-
-**2026-11-27** - **[DSA-6666-1](https://security-tracker.debian.org/tracker/DSA-6666-1)** - postfixadmin
-
-**CVE(s) :**
-- **[CVE-2026-127178](https://www.cve.org/CVERecord?id=CVE-2026-127178)** : **Severity: Unknown** (Score: N/A)
-
-**Debian Version :** trixie
- **Package Version :** postfixadmin 3.3.15+ds-2+deb13u1
- **Type :** DSA
-
-------------------------------
-
-**2026-11-27** - **[DSA-6665-1](https://security-tracker.debian.org/tracker/DSA-6665-1)** - ironic
-
-**CVE(s) :**
-- **[CVE-2026-89419](https://www.cve.org/CVERecord?id=CVE-2026-89419)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-90458](https://www.cve.org/CVERecord?id=CVE-2026-90458)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-90461](https://www.cve.org/CVERecord?id=CVE-2026-90461)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-115638](https://www.cve.org/CVERecord?id=CVE-2026-115638)** : **Severity: Unknown** (Score: N/A)
-
-**Debian Version :** trixie
- **Package Version :** ironic 1:29.0.5-0+deb13u4
- **Type :** DSA
-
-------------------------------
-
-**2026-11-27** - **[DSA-6664-1](https://security-tracker.debian.org/tracker/DSA-6664-1)** - dnsdist
-
-**CVE(s) :**
-- **[CVE-2026-85561](https://www.cve.org/CVERecord?id=CVE-2026-85561)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-85562](https://www.cve.org/CVERecord?id=CVE-2026-85562)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-85563](https://www.cve.org/CVERecord?id=CVE-2026-85563)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-85564](https://www.cve.org/CVERecord?id=CVE-2026-85564)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-85565](https://www.cve.org/CVERecord?id=CVE-2026-85565)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-85566](https://www.cve.org/CVERecord?id=CVE-2026-85566)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-85567](https://www.cve.org/CVERecord?id=CVE-2026-85567)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-123755](https://www.cve.org/CVERecord?id=CVE-2026-123755)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-123756](https://www.cve.org/CVERecord?id=CVE-2026-123756)** : **Severity: Unknown** (Score: N/A)
-
-**Debian Version :** trixie
- **Package Version :** dnsdist 2.1.4-1~deb13u1
- **Type :** DSA
 
 ------------------------------
 
