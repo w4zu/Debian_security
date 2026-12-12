@@ -1,5 +1,64 @@
 # Debian Security Advisories (DSA & DLA) - for the last 14 days
 
+**2026-12-11** - **[DLA-4982-1](https://security-tracker.debian.org/tracker/DLA-4982-1)** - chromium
+
+**CVE(s) :**
+- **[CVE-2026-141683](https://www.cve.org/CVERecord?id=CVE-2026-141683)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-141685](https://www.cve.org/CVERecord?id=CVE-2026-141685)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-141692](https://www.cve.org/CVERecord?id=CVE-2026-141692)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-141717](https://www.cve.org/CVERecord?id=CVE-2026-141717)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-141724](https://www.cve.org/CVERecord?id=CVE-2026-141724)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-141752](https://www.cve.org/CVERecord?id=CVE-2026-141752)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-141765](https://www.cve.org/CVERecord?id=CVE-2026-141765)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-141770](https://www.cve.org/CVERecord?id=CVE-2026-141770)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-141830](https://www.cve.org/CVERecord?id=CVE-2026-141830)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-141875](https://www.cve.org/CVERecord?id=CVE-2026-141875)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-147890](https://www.cve.org/CVERecord?id=CVE-2026-147890)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-147903](https://www.cve.org/CVERecord?id=CVE-2026-147903)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-147911](https://www.cve.org/CVERecord?id=CVE-2026-147911)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-147930](https://www.cve.org/CVERecord?id=CVE-2026-147930)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-147931](https://www.cve.org/CVERecord?id=CVE-2026-147931)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-147966](https://www.cve.org/CVERecord?id=CVE-2026-147966)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-147984](https://www.cve.org/CVERecord?id=CVE-2026-147984)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-147989](https://www.cve.org/CVERecord?id=CVE-2026-147989)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-147996](https://www.cve.org/CVERecord?id=CVE-2026-147996)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-148024](https://www.cve.org/CVERecord?id=CVE-2026-148024)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-148026](https://www.cve.org/CVERecord?id=CVE-2026-148026)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-148052](https://www.cve.org/CVERecord?id=CVE-2026-148052)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-148062](https://www.cve.org/CVERecord?id=CVE-2026-148062)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-148066](https://www.cve.org/CVERecord?id=CVE-2026-148066)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-148088](https://www.cve.org/CVERecord?id=CVE-2026-148088)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** bookworm
+ **Package Version :** chromium 156.0.8078.149-1~deb12u1
+ **Type :** DLA
+
+------------------------------
+
 **2026-12-10** - **[DLA-4981-1](https://security-tracker.debian.org/tracker/DLA-4981-1)** - opensaml
 
 **CVE(s) :**
@@ -9138,28 +9197,6 @@
 **Debian Version :** trixie
  **Package Version :** symfony 6.4.51+dfsg-0+deb13u1
  **Type :** DSA
-
-------------------------------
-
-**2026-11-28** - **[DLA-4949-1](https://security-tracker.debian.org/tracker/DLA-4949-1)** - chromium
-
-**CVE(s) :**
-- **[CVE-2026-134401](https://www.cve.org/CVERecord?id=CVE-2026-134401)** : **Severity: Unknown** (Score: N/A)
-
-**Debian Version :** bookworm
- **Package Version :** chromium 156.0.8078.114-1~deb12u1
- **Type :** DLA
-
-------------------------------
-
-**2026-11-28** - **[DLA-4946-1](https://security-tracker.debian.org/tracker/DLA-4946-1)** - libzstd
-
-**CVE(s) :**
-- **[CVE-2026-124851](https://www.cve.org/CVERecord?id=CVE-2026-124851)** : **Severity: Unknown** (Score: N/A)
-
-**Debian Version :** bookworm
- **Package Version :** libzstd 1.5.4+dfsg2-5+deb12u1
- **Type :** DLA
 
 ------------------------------
 
