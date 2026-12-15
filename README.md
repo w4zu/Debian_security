@@ -1,5 +1,53 @@
 # Debian Security Advisories (DSA & DLA) - for the last 14 days
 
+**2026-12-14** - **[DSA-6713-1](https://security-tracker.debian.org/tracker/DSA-6713-1)** - gst-plugins-bad1.0
+
+**CVE(s) :**
+- **[CVE-2026-14935](https://www.cve.org/CVERecord?id=CVE-2026-14935)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-53702](https://www.cve.org/CVERecord?id=CVE-2026-53702)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-59691](https://www.cve.org/CVERecord?id=CVE-2026-59691)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-59692](https://www.cve.org/CVERecord?id=CVE-2026-59692)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-119727](https://www.cve.org/CVERecord?id=CVE-2026-119727)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-119728](https://www.cve.org/CVERecord?id=CVE-2026-119728)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-119729](https://www.cve.org/CVERecord?id=CVE-2026-119729)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-119777](https://www.cve.org/CVERecord?id=CVE-2026-119777)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-121259](https://www.cve.org/CVERecord?id=CVE-2026-121259)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-121601](https://www.cve.org/CVERecord?id=CVE-2026-121601)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-121611](https://www.cve.org/CVERecord?id=CVE-2026-121611)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-125706](https://www.cve.org/CVERecord?id=CVE-2026-125706)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-125707](https://www.cve.org/CVERecord?id=CVE-2026-125707)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-125734](https://www.cve.org/CVERecord?id=CVE-2026-125734)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** trixie
+ **Package Version :** gst-plugins-bad1.0 1.26.2-3+deb13u4
+ **Type :** DSA
+
+------------------------------
+
+**2026-12-14** - **[DSA-6712-1](https://security-tracker.debian.org/tracker/DSA-6712-1)** - network-manager-sstp
+
+**CVE(s) :**
+- **[CVE-2026-91838](https://www.cve.org/CVERecord?id=CVE-2026-91838)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** trixie
+ **Package Version :** network-manager-sstp 1.3.2-1+deb13u1
+ **Type :** DSA
+
+------------------------------
+
 **2026-12-13** - **[DLA-4987-1](https://security-tracker.debian.org/tracker/DLA-4987-1)** - pgbouncer
 
 **CVE(s) :**
@@ -52,9 +100,9 @@
 
 - **[CVE-2026-84790](https://www.cve.org/CVERecord?id=CVE-2026-84790)** : 🔥 **Severity: High** (Score: 7.6)
 
-- **[CVE-2026-135412](https://www.cve.org/CVERecord?id=CVE-2026-135412)** : **Severity: Unknown** (Score: N/A)
+- **[CVE-2026-135412](https://www.cve.org/CVERecord?id=CVE-2026-135412)** : 🔥 **Severity: High** (Score: 8.7)
 
-- **[CVE-2026-142094](https://www.cve.org/CVERecord?id=CVE-2026-142094)** : **Severity: Unknown** (Score: N/A)
+- **[CVE-2026-142094](https://www.cve.org/CVERecord?id=CVE-2026-142094)** : 🔥 **Severity: High** (Score: 7.1)
 
 **Debian Version :** trixie
  **Package Version :** openvpn 2.6.14-1+deb13u4
@@ -7109,9 +7157,9 @@
 
 - **[CVE-2026-84790](https://www.cve.org/CVERecord?id=CVE-2026-84790)** : 🔥 **Severity: High** (Score: 7.6)
 
-- **[CVE-2026-135412](https://www.cve.org/CVERecord?id=CVE-2026-135412)** : **Severity: Unknown** (Score: N/A)
+- **[CVE-2026-135412](https://www.cve.org/CVERecord?id=CVE-2026-135412)** : 🔥 **Severity: High** (Score: 8.7)
 
-- **[CVE-2026-142094](https://www.cve.org/CVERecord?id=CVE-2026-142094)** : **Severity: Unknown** (Score: N/A)
+- **[CVE-2026-142094](https://www.cve.org/CVERecord?id=CVE-2026-142094)** : 🔥 **Severity: High** (Score: 7.1)
 
 **Debian Version :** bookworm
  **Package Version :** openvpn 2.6.14-0+deb12u3
@@ -8985,81 +9033,6 @@
 
 **Debian Version :** trixie
  **Package Version :** nginx 1.26.3-3+deb13u12
- **Type :** DSA
-
-------------------------------
-
-**2026-12-01** - **[DLA-4959-1](https://security-tracker.debian.org/tracker/DLA-4959-1)** - libheif
-
-**CVE(s) :**
-- **[CVE-2026-32882](https://www.cve.org/CVERecord?id=CVE-2026-32882)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-47247](https://www.cve.org/CVERecord?id=CVE-2026-47247)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-84384](https://www.cve.org/CVERecord?id=CVE-2026-84384)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-84447](https://www.cve.org/CVERecord?id=CVE-2026-84447)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-84449](https://www.cve.org/CVERecord?id=CVE-2026-84449)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-142504](https://www.cve.org/CVERecord?id=CVE-2026-142504)** : 🟠 **Severity: Medium** (Score: 6)
-
-**Debian Version :** bookworm
- **Package Version :** libheif 1.15.1-1+deb12u2
- **Type :** DLA
-
-------------------------------
-
-**2026-12-01** - **[DLA-4958-1](https://security-tracker.debian.org/tracker/DLA-4958-1)** - imagemagick
-
-**CVE(s) :**
-- **[CVE-2026-109282](https://www.cve.org/CVERecord?id=CVE-2026-109282)** : 🟠 **Severity: Medium** (Score: 2)
-
-- **[CVE-2026-123273](https://www.cve.org/CVERecord?id=CVE-2026-123273)** : 🔥 **Severity: High** (Score: 7.1)
-
-- **[CVE-2026-130651](https://www.cve.org/CVERecord?id=CVE-2026-130651)** : 🟠 **Severity: Medium** (Score: 4.8)
-
-- **[CVE-2026-130652](https://www.cve.org/CVERecord?id=CVE-2026-130652)** : 🟠 **Severity: Medium** (Score: 4.8)
-
-- **[CVE-2026-130653](https://www.cve.org/CVERecord?id=CVE-2026-130653)** : 🟠 **Severity: Medium** (Score: 4.8)
-
-- **[CVE-2026-130654](https://www.cve.org/CVERecord?id=CVE-2026-130654)** : 🟠 **Severity: Medium** (Score: 5.1)
-
-- **[CVE-2026-130655](https://www.cve.org/CVERecord?id=CVE-2026-130655)** : 🟠 **Severity: Medium** (Score: 6.9)
-
-- **[CVE-2026-130656](https://www.cve.org/CVERecord?id=CVE-2026-130656)** : 🟠 **Severity: Medium** (Score: 6.3)
-
-- **[CVE-2026-130657](https://www.cve.org/CVERecord?id=CVE-2026-130657)** : 🟠 **Severity: Medium** (Score: 4.8)
-
-- **[CVE-2026-130658](https://www.cve.org/CVERecord?id=CVE-2026-130658)** : 🟠 **Severity: Medium** (Score: 6.3)
-
-- **[CVE-2026-130659](https://www.cve.org/CVERecord?id=CVE-2026-130659)** : 🟠 **Severity: Medium** (Score: 6.9)
-
-- **[CVE-2026-130660](https://www.cve.org/CVERecord?id=CVE-2026-130660)** : 🟠 **Severity: Medium** (Score: 4.8)
-
-- **[CVE-2026-130662](https://www.cve.org/CVERecord?id=CVE-2026-130662)** : 🟠 **Severity: Medium** (Score: 6.3)
-
-- **[CVE-2026-130663](https://www.cve.org/CVERecord?id=CVE-2026-130663)** : 🟠 **Severity: Medium** (Score: 5.4)
-
-- **[CVE-2026-130664](https://www.cve.org/CVERecord?id=CVE-2026-130664)** : 🟠 **Severity: Medium** (Score: 2)
-
-- **[CVE-2026-130667](https://www.cve.org/CVERecord?id=CVE-2026-130667)** : 🟠 **Severity: Medium** (Score: 4.8)
-
-- **[CVE-2026-130670](https://www.cve.org/CVERecord?id=CVE-2026-130670)** : 🟠 **Severity: Medium** (Score: 4.8)
-
-**Debian Version :** bookworm
- **Package Version :** imagemagick 8:6.9.11.60+dfsg-1.6+deb12u16
- **Type :** DLA
-
-------------------------------
-
-**2026-12-01** - **[DSA-6676-1](https://security-tracker.debian.org/tracker/DSA-6676-1)** - okular
-
-**CVE(s) :**
-- **[CVE-2026-124454](https://www.cve.org/CVERecord?id=CVE-2026-124454)** : **Severity: Unknown** (Score: N/A)
-
-**Debian Version :** trixie
- **Package Version :** okular 4:25.04.2-1+deb13u2
  **Type :** DSA
 
 ------------------------------
