@@ -1,5 +1,150 @@
 # Debian Security Advisories (DSA & DLA) - for the last 14 days
 
+**2026-12-17** - **[DLA-4993-1](https://security-tracker.debian.org/tracker/DLA-4993-1)** - php8.2
+
+**CVE(s) :**
+- **[CVE-2024-8928](https://www.cve.org/CVERecord?id=CVE-2024-8928)** : 🔥 **Severity: High** (Score: 8.7)
+
+- **[CVE-2026-128988](https://www.cve.org/CVERecord?id=CVE-2026-128988)** : 🔥 **Severity: High** (Score: 9.2)
+
+- **[CVE-2026-150185](https://www.cve.org/CVERecord?id=CVE-2026-150185)** : 🔥 **Severity: High** (Score: 8.7)
+
+- **[CVE-2026-150387](https://www.cve.org/CVERecord?id=CVE-2026-150387)** : 🟠 **Severity: Medium** (Score: 5.3)
+
+- **[CVE-2026-150630](https://www.cve.org/CVERecord?id=CVE-2026-150630)** : 🔥 **Severity: High** (Score: 9.2)
+
+- **[CVE-2026-150690](https://www.cve.org/CVERecord?id=CVE-2026-150690)** : 🟠 **Severity: Medium** (Score: 6.3)
+
+- **[CVE-2026-150691](https://www.cve.org/CVERecord?id=CVE-2026-150691)** : 🔥 **Severity: High** (Score: 9.2)
+
+- **[CVE-2026-150728](https://www.cve.org/CVERecord?id=CVE-2026-150728)** : 🟠 **Severity: Medium** (Score: 6.3)
+
+- **[CVE-2026-150739](https://www.cve.org/CVERecord?id=CVE-2026-150739)** : 🔥 **Severity: High** (Score: 8.2)
+
+- **[CVE-2026-151055](https://www.cve.org/CVERecord?id=CVE-2026-151055)** : 🟠 **Severity: Medium** (Score: 6.9)
+
+- **[CVE-2026-151056](https://www.cve.org/CVERecord?id=CVE-2026-151056)** : 🟠 **Severity: Medium** (Score: 6.9)
+
+- **[CVE-2026-151070](https://www.cve.org/CVERecord?id=CVE-2026-151070)** : 🔥 **Severity: High** (Score: 9.3)
+
+- **[CVE-2026-151083](https://www.cve.org/CVERecord?id=CVE-2026-151083)** : 🟠 **Severity: Medium** (Score: 6.9)
+
+- **[CVE-2026-151112](https://www.cve.org/CVERecord?id=CVE-2026-151112)** : 🟠 **Severity: Medium** (Score: 6.9)
+
+- **[CVE-2026-151113](https://www.cve.org/CVERecord?id=CVE-2026-151113)** : 🔥 **Severity: High** (Score: 9.2)
+
+**Debian Version :** bookworm
+ **Package Version :** php8.2 8.2.37-1~deb12u1
+ **Type :** DLA
+
+------------------------------
+
+**2026-12-17** - **[DSA-6722-1](https://security-tracker.debian.org/tracker/DSA-6722-1)** - dropbear
+
+**CVE(s) :**
+- **[CVE-2026-146431](https://www.cve.org/CVERecord?id=CVE-2026-146431)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** trixie
+ **Package Version :** dropbear 2025.89-1~deb13u2
+ **Type :** DSA
+
+------------------------------
+
+**2026-12-17** - **[DSA-6721-1](https://security-tracker.debian.org/tracker/DSA-6721-1)** - libtomcrypt
+
+**CVE(s) :**
+- **[CVE-2026-146431](https://www.cve.org/CVERecord?id=CVE-2026-146431)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** trixie
+ **Package Version :** libtomcrypt 1.18.2+dfsg-7+deb13u1
+ **Type :** DSA
+
+------------------------------
+
+**2026-12-17** - **[DSA-6720-1](https://security-tracker.debian.org/tracker/DSA-6720-1)** - php8.4
+
+**CVE(s) :**
+- **[CVE-2024-8928](https://www.cve.org/CVERecord?id=CVE-2024-8928)** : 🔥 **Severity: High** (Score: 8.7)
+
+- **[CVE-2026-128988](https://www.cve.org/CVERecord?id=CVE-2026-128988)** : 🔥 **Severity: High** (Score: 9.2)
+
+- **[CVE-2026-150185](https://www.cve.org/CVERecord?id=CVE-2026-150185)** : 🔥 **Severity: High** (Score: 8.7)
+
+- **[CVE-2026-150387](https://www.cve.org/CVERecord?id=CVE-2026-150387)** : 🟠 **Severity: Medium** (Score: 5.3)
+
+- **[CVE-2026-150630](https://www.cve.org/CVERecord?id=CVE-2026-150630)** : 🔥 **Severity: High** (Score: 9.2)
+
+- **[CVE-2026-150690](https://www.cve.org/CVERecord?id=CVE-2026-150690)** : 🟠 **Severity: Medium** (Score: 6.3)
+
+- **[CVE-2026-150691](https://www.cve.org/CVERecord?id=CVE-2026-150691)** : 🔥 **Severity: High** (Score: 9.2)
+
+- **[CVE-2026-150728](https://www.cve.org/CVERecord?id=CVE-2026-150728)** : 🟠 **Severity: Medium** (Score: 6.3)
+
+- **[CVE-2026-150739](https://www.cve.org/CVERecord?id=CVE-2026-150739)** : 🔥 **Severity: High** (Score: 8.2)
+
+- **[CVE-2026-151055](https://www.cve.org/CVERecord?id=CVE-2026-151055)** : 🟠 **Severity: Medium** (Score: 6.9)
+
+- **[CVE-2026-151056](https://www.cve.org/CVERecord?id=CVE-2026-151056)** : 🟠 **Severity: Medium** (Score: 6.9)
+
+- **[CVE-2026-151070](https://www.cve.org/CVERecord?id=CVE-2026-151070)** : 🔥 **Severity: High** (Score: 9.3)
+
+- **[CVE-2026-151083](https://www.cve.org/CVERecord?id=CVE-2026-151083)** : 🟠 **Severity: Medium** (Score: 6.9)
+
+- **[CVE-2026-151112](https://www.cve.org/CVERecord?id=CVE-2026-151112)** : 🟠 **Severity: Medium** (Score: 6.9)
+
+- **[CVE-2026-151113](https://www.cve.org/CVERecord?id=CVE-2026-151113)** : 🔥 **Severity: High** (Score: 9.2)
+
+**Debian Version :** trixie
+ **Package Version :** php8.4 8.4.29-1~deb13u1
+ **Type :** DSA
+
+------------------------------
+
+**2026-12-17** - **[DSA-6719-1](https://security-tracker.debian.org/tracker/DSA-6719-1)** - samba
+
+**CVE(s) :**
+- **[CVE-2026-120375](https://www.cve.org/CVERecord?id=CVE-2026-120375)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-125627](https://www.cve.org/CVERecord?id=CVE-2026-125627)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-125628](https://www.cve.org/CVERecord?id=CVE-2026-125628)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-125632](https://www.cve.org/CVERecord?id=CVE-2026-125632)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-125635](https://www.cve.org/CVERecord?id=CVE-2026-125635)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-125636](https://www.cve.org/CVERecord?id=CVE-2026-125636)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-135112](https://www.cve.org/CVERecord?id=CVE-2026-135112)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-135113](https://www.cve.org/CVERecord?id=CVE-2026-135113)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-135115](https://www.cve.org/CVERecord?id=CVE-2026-135115)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-142144](https://www.cve.org/CVERecord?id=CVE-2026-142144)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-142145](https://www.cve.org/CVERecord?id=CVE-2026-142145)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-142146](https://www.cve.org/CVERecord?id=CVE-2026-142146)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-142147](https://www.cve.org/CVERecord?id=CVE-2026-142147)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-142149](https://www.cve.org/CVERecord?id=CVE-2026-142149)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-151236](https://www.cve.org/CVERecord?id=CVE-2026-151236)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-154252](https://www.cve.org/CVERecord?id=CVE-2026-154252)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-154253](https://www.cve.org/CVERecord?id=CVE-2026-154253)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-154254](https://www.cve.org/CVERecord?id=CVE-2026-154254)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** trixie
+ **Package Version :** samba 2:4.22.11+dfsg-0+deb13u3
+ **Type :** DSA
+
+------------------------------
+
 **2026-12-16** - **[DLA-4992-1](https://security-tracker.debian.org/tracker/DLA-4992-1)** - strongswan
 
 **CVE(s) :**
@@ -11230,6 +11375,8 @@
 - **[CVE-2026-144456](https://www.cve.org/CVERecord?id=CVE-2026-144456)** : 🟠 **Severity: Medium** (Score: 6.8)
 
 - **[CVE-2026-145314](https://www.cve.org/CVERecord?id=CVE-2026-145314)** : 🔥 **Severity: High** (Score: 7.2)
+
+- **[CVE-2026-154770](https://www.cve.org/CVERecord?id=CVE-2026-154770)** : 🟠 **Severity: Medium** (Score: 5.7)
 
 **Debian Version :** trixie
  **Package Version :** ffmpeg 7:7.1.6-0+deb13u1
