@@ -11376,7 +11376,17 @@
 
 - **[CVE-2026-145314](https://www.cve.org/CVERecord?id=CVE-2026-145314)** : 🔥 **Severity: High** (Score: 7.2)
 
+- **[CVE-2026-154766](https://www.cve.org/CVERecord?id=CVE-2026-154766)** : 🟠 **Severity: Medium** (Score: 2)
+
+- **[CVE-2026-154767](https://www.cve.org/CVERecord?id=CVE-2026-154767)** : 🟠 **Severity: Medium** (Score: 5.8)
+
 - **[CVE-2026-154770](https://www.cve.org/CVERecord?id=CVE-2026-154770)** : 🟠 **Severity: Medium** (Score: 5.7)
+
+- **[CVE-2026-154764](https://www.cve.org/CVERecord?id=CVE-2026-154764)** : 🟠 **Severity: Medium** (Score: 5.8)
+
+- **[CVE-2026-154763](https://www.cve.org/CVERecord?id=CVE-2026-154763)** : 🟠 **Severity: Medium** (Score: 6.8)
+
+- **[CVE-2026-154762](https://www.cve.org/CVERecord?id=CVE-2026-154762)** : 🟠 **Severity: Medium** (Score: 6.8)
 
 **Debian Version :** trixie
  **Package Version :** ffmpeg 7:7.1.6-0+deb13u1
