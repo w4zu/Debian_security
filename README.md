@@ -11388,6 +11388,10 @@
 
 - **[CVE-2026-154762](https://www.cve.org/CVERecord?id=CVE-2026-154762)** : 🟠 **Severity: Medium** (Score: 6.8)
 
+- **[CVE-2026-154760](https://www.cve.org/CVERecord?id=CVE-2026-154760)** : 🔥 **Severity: High** (Score: 7.3)
+
+- **[CVE-2026-154757](https://www.cve.org/CVERecord?id=CVE-2026-154757)** : 🟠 **Severity: Medium** (Score: 5.8)
+
 **Debian Version :** trixie
  **Package Version :** ffmpeg 7:7.1.6-0+deb13u1
  **Type :** DSA
