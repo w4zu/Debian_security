@@ -1,5 +1,28 @@
 # Debian Security Advisories (DSA & DLA) - for the last 14 days
 
+**2026-12-19** - **[DLA-4996-1](https://security-tracker.debian.org/tracker/DLA-4996-1)** - wordpress
+
+**CVE(s) :**
+- **[CVE-2023-5692](https://www.cve.org/CVERecord?id=CVE-2023-5692)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-64638](https://www.cve.org/CVERecord?id=CVE-2026-64638)** : 🔥 **Severity: High** (Score: 8.9)
+
+- **[CVE-2026-65640](https://www.cve.org/CVERecord?id=CVE-2026-65640)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-66666](https://www.cve.org/CVERecord?id=CVE-2026-66666)** : 🟠 **Severity: Medium** (Score: 6.9)
+
+- **[CVE-2026-87902](https://www.cve.org/CVERecord?id=CVE-2026-87902)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-93485](https://www.cve.org/CVERecord?id=CVE-2026-93485)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-119977](https://www.cve.org/CVERecord?id=CVE-2026-119977)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** bookworm
+ **Package Version :** wordpress 6.1.17+dfsg1-0+deb12u1
+ **Type :** DLA
+
+------------------------------
+
 **2026-12-19** - **[DLA-4995-1](https://security-tracker.debian.org/tracker/DLA-4995-1)** - expat
 
 **CVE(s) :**
