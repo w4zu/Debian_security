@@ -1,5 +1,16 @@
 # Debian Security Advisories (DSA & DLA) - for the last 14 days
 
+**2026-12-19** - **[DLA-4994-1](https://security-tracker.debian.org/tracker/DLA-4994-1)** - ruby-graphql
+
+**CVE(s) :**
+- **[CVE-2025-27407](https://www.cve.org/CVERecord?id=CVE-2025-27407)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** bookworm
+ **Package Version :** ruby-graphql 1.13.15-1+deb12u1
+ **Type :** DLA
+
+------------------------------
+
 **2026-12-17** - **[DLA-4993-1](https://security-tracker.debian.org/tracker/DLA-4993-1)** - php8.2
 
 **CVE(s) :**
