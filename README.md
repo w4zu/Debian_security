@@ -1,5 +1,36 @@
 # Debian Security Advisories (DSA & DLA) - for the last 14 days
 
+**2026-12-19** - **[DLA-4995-1](https://security-tracker.debian.org/tracker/DLA-4995-1)** - expat
+
+**CVE(s) :**
+- **[CVE-2026-41080](https://www.cve.org/CVERecord?id=CVE-2026-41080)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-113351](https://www.cve.org/CVERecord?id=CVE-2026-113351)** : 🔥 **Severity: High** (Score: 8.2)
+
+- **[CVE-2026-115506](https://www.cve.org/CVERecord?id=CVE-2026-115506)** : 🔥 **Severity: High** (Score: 8.7)
+
+- **[CVE-2026-117610](https://www.cve.org/CVERecord?id=CVE-2026-117610)** : 🔥 **Severity: High** (Score: 8.2)
+
+- **[CVE-2026-118370](https://www.cve.org/CVERecord?id=CVE-2026-118370)** : 🔥 **Severity: High** (Score: 8.2)
+
+- **[CVE-2026-124317](https://www.cve.org/CVERecord?id=CVE-2026-124317)** : 🟠 **Severity: Medium** (Score: 6.3)
+
+- **[CVE-2026-128241](https://www.cve.org/CVERecord?id=CVE-2026-128241)** : 🟠 **Severity: Medium** (Score: 4.1)
+
+- **[CVE-2026-134703](https://www.cve.org/CVERecord?id=CVE-2026-134703)** : 🟠 **Severity: Medium** (Score: 6.3)
+
+- **[CVE-2026-137992](https://www.cve.org/CVERecord?id=CVE-2026-137992)** : 🔥 **Severity: High** (Score: 8.7)
+
+- **[CVE-2026-141595](https://www.cve.org/CVERecord?id=CVE-2026-141595)** : 🔥 **Severity: High** (Score: 8.7)
+
+- **[CVE-2026-141596](https://www.cve.org/CVERecord?id=CVE-2026-141596)** : 🔥 **Severity: High** (Score: 8.2)
+
+**Debian Version :** bookworm
+ **Package Version :** expat 2.5.0-1+deb12u6
+ **Type :** DLA
+
+------------------------------
+
 **2026-12-19** - **[DLA-4994-1](https://security-tracker.debian.org/tracker/DLA-4994-1)** - ruby-graphql
 
 **CVE(s) :**
