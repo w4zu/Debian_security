@@ -1,5 +1,66 @@
 # Debian Security Advisories (DSA & DLA) - for the last 14 days
 
+**2026-12-20** - **[DSA-6723-1](https://security-tracker.debian.org/tracker/DSA-6723-1)** - chromium
+
+**CVE(s) :**
+- **[CVE-2026-121035](https://www.cve.org/CVERecord?id=CVE-2026-121035)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-121052](https://www.cve.org/CVERecord?id=CVE-2026-121052)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-121083](https://www.cve.org/CVERecord?id=CVE-2026-121083)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-121118](https://www.cve.org/CVERecord?id=CVE-2026-121118)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-121185](https://www.cve.org/CVERecord?id=CVE-2026-121185)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-121189](https://www.cve.org/CVERecord?id=CVE-2026-121189)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-130982](https://www.cve.org/CVERecord?id=CVE-2026-130982)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-147884](https://www.cve.org/CVERecord?id=CVE-2026-147884)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-147895](https://www.cve.org/CVERecord?id=CVE-2026-147895)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-147986](https://www.cve.org/CVERecord?id=CVE-2026-147986)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-148009](https://www.cve.org/CVERecord?id=CVE-2026-148009)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-148081](https://www.cve.org/CVERecord?id=CVE-2026-148081)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-153128](https://www.cve.org/CVERecord?id=CVE-2026-153128)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-153232](https://www.cve.org/CVERecord?id=CVE-2026-153232)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-153233](https://www.cve.org/CVERecord?id=CVE-2026-153233)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-153311](https://www.cve.org/CVERecord?id=CVE-2026-153311)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-155242](https://www.cve.org/CVERecord?id=CVE-2026-155242)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-155244](https://www.cve.org/CVERecord?id=CVE-2026-155244)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-155247](https://www.cve.org/CVERecord?id=CVE-2026-155247)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-155248](https://www.cve.org/CVERecord?id=CVE-2026-155248)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-155250](https://www.cve.org/CVERecord?id=CVE-2026-155250)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-155251](https://www.cve.org/CVERecord?id=CVE-2026-155251)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-155252](https://www.cve.org/CVERecord?id=CVE-2026-155252)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-155255](https://www.cve.org/CVERecord?id=CVE-2026-155255)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-155256](https://www.cve.org/CVERecord?id=CVE-2026-155256)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-155257](https://www.cve.org/CVERecord?id=CVE-2026-155257)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** trixie
+ **Package Version :** chromium 156.0.8078.159-1~deb13u1
+ **Type :** DSA
+
+------------------------------
+
 **2026-12-19** - **[DLA-4996-1](https://security-tracker.debian.org/tracker/DLA-4996-1)** - wordpress
 
 **CVE(s) :**
