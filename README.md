@@ -1,5 +1,91 @@
 # Debian Security Advisories (DSA & DLA) - for the last 14 days
 
+**2026-12-22** - **[DLA-5003-1](https://security-tracker.debian.org/tracker/DLA-5003-1)** - lemonldap-ng
+
+**CVE(s) :**
+- **[CVE-2026-129497](https://www.cve.org/CVERecord?id=CVE-2026-129497)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-129498](https://www.cve.org/CVERecord?id=CVE-2026-129498)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-129499](https://www.cve.org/CVERecord?id=CVE-2026-129499)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-135672](https://www.cve.org/CVERecord?id=CVE-2026-135672)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-135680](https://www.cve.org/CVERecord?id=CVE-2026-135680)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-156971](https://www.cve.org/CVERecord?id=CVE-2026-156971)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-156973](https://www.cve.org/CVERecord?id=CVE-2026-156973)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-156974](https://www.cve.org/CVERecord?id=CVE-2026-156974)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-156975](https://www.cve.org/CVERecord?id=CVE-2026-156975)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-156976](https://www.cve.org/CVERecord?id=CVE-2026-156976)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-156977](https://www.cve.org/CVERecord?id=CVE-2026-156977)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-156978](https://www.cve.org/CVERecord?id=CVE-2026-156978)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-156979](https://www.cve.org/CVERecord?id=CVE-2026-156979)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-156980](https://www.cve.org/CVERecord?id=CVE-2026-156980)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-156981](https://www.cve.org/CVERecord?id=CVE-2026-156981)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-156982](https://www.cve.org/CVERecord?id=CVE-2026-156982)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-156983](https://www.cve.org/CVERecord?id=CVE-2026-156983)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** bookworm
+ **Package Version :** lemonldap-ng 2.16.1+ds-deb12u11
+ **Type :** DLA
+
+------------------------------
+
+**2026-12-22** - **[DSA-6730-1](https://security-tracker.debian.org/tracker/DSA-6730-1)** - lemonldap-ng
+
+**CVE(s) :**
+- **[CVE-2026-129497](https://www.cve.org/CVERecord?id=CVE-2026-129497)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-129498](https://www.cve.org/CVERecord?id=CVE-2026-129498)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-129499](https://www.cve.org/CVERecord?id=CVE-2026-129499)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-135672](https://www.cve.org/CVERecord?id=CVE-2026-135672)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-135680](https://www.cve.org/CVERecord?id=CVE-2026-135680)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-156971](https://www.cve.org/CVERecord?id=CVE-2026-156971)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-156973](https://www.cve.org/CVERecord?id=CVE-2026-156973)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-156974](https://www.cve.org/CVERecord?id=CVE-2026-156974)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-156975](https://www.cve.org/CVERecord?id=CVE-2026-156975)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-156976](https://www.cve.org/CVERecord?id=CVE-2026-156976)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-156977](https://www.cve.org/CVERecord?id=CVE-2026-156977)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-156978](https://www.cve.org/CVERecord?id=CVE-2026-156978)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-156979](https://www.cve.org/CVERecord?id=CVE-2026-156979)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-156980](https://www.cve.org/CVERecord?id=CVE-2026-156980)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-156981](https://www.cve.org/CVERecord?id=CVE-2026-156981)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-156982](https://www.cve.org/CVERecord?id=CVE-2026-156982)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-156983](https://www.cve.org/CVERecord?id=CVE-2026-156983)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** trixie
+ **Package Version :** lemonldap-ng 2.21.2+ds-1+deb13u6
+ **Type :** DSA
+
+------------------------------
+
 **2026-12-22** - **[DSA-6729-1](https://security-tracker.debian.org/tracker/DSA-6729-1)** - mediawiki
 
 **CVE(s) :**
