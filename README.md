@@ -1,5 +1,65 @@
 # Debian Security Advisories (DSA & DLA) - for the last 14 days
 
+**2026-12-22** - **[DSA-6729-1](https://security-tracker.debian.org/tracker/DSA-6729-1)** - mediawiki
+
+**CVE(s) :**
+- **[CVE-2026-151259](https://www.cve.org/CVERecord?id=CVE-2026-151259)** : 🟠 **Severity: Medium** (Score: 5.3)
+
+- **[CVE-2026-151261](https://www.cve.org/CVERecord?id=CVE-2026-151261)** : 🟠 **Severity: Medium** (Score: 6.9)
+
+- **[CVE-2026-151265](https://www.cve.org/CVERecord?id=CVE-2026-151265)** : 🟠 **Severity: Medium** (Score: 6.9)
+
+- **[CVE-2026-151274](https://www.cve.org/CVERecord?id=CVE-2026-151274)** : 🟠 **Severity: Medium** (Score: 6.9)
+
+- **[CVE-2026-151275](https://www.cve.org/CVERecord?id=CVE-2026-151275)** : 🟠 **Severity: Medium** (Score: 5.3)
+
+- **[CVE-2026-151277](https://www.cve.org/CVERecord?id=CVE-2026-151277)** : 🟠 **Severity: Medium** (Score: 5.1)
+
+- **[CVE-2026-151278](https://www.cve.org/CVERecord?id=CVE-2026-151278)** : 🟠 **Severity: Medium** (Score: 5.1)
+
+- **[CVE-2026-151279](https://www.cve.org/CVERecord?id=CVE-2026-151279)** : 🟠 **Severity: Medium** (Score: 4.8)
+
+- **[CVE-2026-151280](https://www.cve.org/CVERecord?id=CVE-2026-151280)** : 🟠 **Severity: Medium** (Score: 6.9)
+
+- **[CVE-2026-151285](https://www.cve.org/CVERecord?id=CVE-2026-151285)** : 🟠 **Severity: Medium** (Score: 6.9)
+
+- **[CVE-2026-151286](https://www.cve.org/CVERecord?id=CVE-2026-151286)** : 🟠 **Severity: Medium** (Score: 6.9)
+
+- **[CVE-2026-151288](https://www.cve.org/CVERecord?id=CVE-2026-151288)** : 🟠 **Severity: Medium** (Score: 5.9)
+
+- **[CVE-2026-151289](https://www.cve.org/CVERecord?id=CVE-2026-151289)** : 🟠 **Severity: Medium** (Score: 5.1)
+
+- **[CVE-2026-151291](https://www.cve.org/CVERecord?id=CVE-2026-151291)** : 🔥 **Severity: High** (Score: 8.5)
+
+- **[CVE-2026-151292](https://www.cve.org/CVERecord?id=CVE-2026-151292)** : 🔥 **Severity: High** (Score: 8.7)
+
+- **[CVE-2026-151323](https://www.cve.org/CVERecord?id=CVE-2026-151323)** : 🟠 **Severity: Medium** (Score: 5.1)
+
+- **[CVE-2026-151333](https://www.cve.org/CVERecord?id=CVE-2026-151333)** : 🟠 **Severity: Medium** (Score: 6.9)
+
+- **[CVE-2026-151341](https://www.cve.org/CVERecord?id=CVE-2026-151341)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** trixie
+ **Package Version :** mediawiki 1:1.43.14+dfsg-1~deb13u1
+ **Type :** DSA
+
+------------------------------
+
+**2026-12-21** - **[DLA-5002-1](https://security-tracker.debian.org/tracker/DLA-5002-1)** - djangorestframework
+
+**CVE(s) :**
+- **[CVE-2026-114136](https://www.cve.org/CVERecord?id=CVE-2026-114136)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-114137](https://www.cve.org/CVERecord?id=CVE-2026-114137)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-114138](https://www.cve.org/CVERecord?id=CVE-2026-114138)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** bookworm
+ **Package Version :** djangorestframework 3.14.0-2+deb12u2
+ **Type :** DLA
+
+------------------------------
+
 **2026-12-21** - **[DLA-5001-1](https://security-tracker.debian.org/tracker/DLA-5001-1)** - libwebsockets
 
 **CVE(s) :**
