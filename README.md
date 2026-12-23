@@ -1,5 +1,598 @@
 # Debian Security Advisories (DSA & DLA) - for the last 14 days
 
+**2026-12-23** - **[DLA-5006-1](https://security-tracker.debian.org/tracker/DLA-5006-1)** - linux-6.12
+
+**CVE(s) :**
+- **[CVE-2026-98364](https://www.cve.org/CVERecord?id=CVE-2026-98364)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-99522](https://www.cve.org/CVERecord?id=CVE-2026-99522)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143053](https://www.cve.org/CVERecord?id=CVE-2026-143053)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143094](https://www.cve.org/CVERecord?id=CVE-2026-143094)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143166](https://www.cve.org/CVERecord?id=CVE-2026-143166)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143187](https://www.cve.org/CVERecord?id=CVE-2026-143187)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143188](https://www.cve.org/CVERecord?id=CVE-2026-143188)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143194](https://www.cve.org/CVERecord?id=CVE-2026-143194)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143206](https://www.cve.org/CVERecord?id=CVE-2026-143206)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143207](https://www.cve.org/CVERecord?id=CVE-2026-143207)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143208](https://www.cve.org/CVERecord?id=CVE-2026-143208)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143214](https://www.cve.org/CVERecord?id=CVE-2026-143214)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143223](https://www.cve.org/CVERecord?id=CVE-2026-143223)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143225](https://www.cve.org/CVERecord?id=CVE-2026-143225)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143227](https://www.cve.org/CVERecord?id=CVE-2026-143227)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143230](https://www.cve.org/CVERecord?id=CVE-2026-143230)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143231](https://www.cve.org/CVERecord?id=CVE-2026-143231)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143232](https://www.cve.org/CVERecord?id=CVE-2026-143232)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143240](https://www.cve.org/CVERecord?id=CVE-2026-143240)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143242](https://www.cve.org/CVERecord?id=CVE-2026-143242)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143245](https://www.cve.org/CVERecord?id=CVE-2026-143245)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143246](https://www.cve.org/CVERecord?id=CVE-2026-143246)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143250](https://www.cve.org/CVERecord?id=CVE-2026-143250)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143251](https://www.cve.org/CVERecord?id=CVE-2026-143251)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143259](https://www.cve.org/CVERecord?id=CVE-2026-143259)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143268](https://www.cve.org/CVERecord?id=CVE-2026-143268)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143271](https://www.cve.org/CVERecord?id=CVE-2026-143271)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143278](https://www.cve.org/CVERecord?id=CVE-2026-143278)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143286](https://www.cve.org/CVERecord?id=CVE-2026-143286)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143288](https://www.cve.org/CVERecord?id=CVE-2026-143288)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143289](https://www.cve.org/CVERecord?id=CVE-2026-143289)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143291](https://www.cve.org/CVERecord?id=CVE-2026-143291)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143293](https://www.cve.org/CVERecord?id=CVE-2026-143293)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143297](https://www.cve.org/CVERecord?id=CVE-2026-143297)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143302](https://www.cve.org/CVERecord?id=CVE-2026-143302)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143311](https://www.cve.org/CVERecord?id=CVE-2026-143311)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143312](https://www.cve.org/CVERecord?id=CVE-2026-143312)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143316](https://www.cve.org/CVERecord?id=CVE-2026-143316)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143323](https://www.cve.org/CVERecord?id=CVE-2026-143323)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143324](https://www.cve.org/CVERecord?id=CVE-2026-143324)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143329](https://www.cve.org/CVERecord?id=CVE-2026-143329)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143339](https://www.cve.org/CVERecord?id=CVE-2026-143339)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143341](https://www.cve.org/CVERecord?id=CVE-2026-143341)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143342](https://www.cve.org/CVERecord?id=CVE-2026-143342)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143344](https://www.cve.org/CVERecord?id=CVE-2026-143344)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143346](https://www.cve.org/CVERecord?id=CVE-2026-143346)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143353](https://www.cve.org/CVERecord?id=CVE-2026-143353)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143358](https://www.cve.org/CVERecord?id=CVE-2026-143358)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143363](https://www.cve.org/CVERecord?id=CVE-2026-143363)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143377](https://www.cve.org/CVERecord?id=CVE-2026-143377)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143470](https://www.cve.org/CVERecord?id=CVE-2026-143470)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143471](https://www.cve.org/CVERecord?id=CVE-2026-143471)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143472](https://www.cve.org/CVERecord?id=CVE-2026-143472)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143483](https://www.cve.org/CVERecord?id=CVE-2026-143483)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143484](https://www.cve.org/CVERecord?id=CVE-2026-143484)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143490](https://www.cve.org/CVERecord?id=CVE-2026-143490)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143502](https://www.cve.org/CVERecord?id=CVE-2026-143502)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143503](https://www.cve.org/CVERecord?id=CVE-2026-143503)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143504](https://www.cve.org/CVERecord?id=CVE-2026-143504)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143505](https://www.cve.org/CVERecord?id=CVE-2026-143505)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143506](https://www.cve.org/CVERecord?id=CVE-2026-143506)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143510](https://www.cve.org/CVERecord?id=CVE-2026-143510)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143521](https://www.cve.org/CVERecord?id=CVE-2026-143521)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143530](https://www.cve.org/CVERecord?id=CVE-2026-143530)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143545](https://www.cve.org/CVERecord?id=CVE-2026-143545)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143546](https://www.cve.org/CVERecord?id=CVE-2026-143546)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143560](https://www.cve.org/CVERecord?id=CVE-2026-143560)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143566](https://www.cve.org/CVERecord?id=CVE-2026-143566)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143576](https://www.cve.org/CVERecord?id=CVE-2026-143576)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143579](https://www.cve.org/CVERecord?id=CVE-2026-143579)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143594](https://www.cve.org/CVERecord?id=CVE-2026-143594)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143599](https://www.cve.org/CVERecord?id=CVE-2026-143599)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143605](https://www.cve.org/CVERecord?id=CVE-2026-143605)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143612](https://www.cve.org/CVERecord?id=CVE-2026-143612)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143614](https://www.cve.org/CVERecord?id=CVE-2026-143614)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143616](https://www.cve.org/CVERecord?id=CVE-2026-143616)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143618](https://www.cve.org/CVERecord?id=CVE-2026-143618)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143626](https://www.cve.org/CVERecord?id=CVE-2026-143626)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143633](https://www.cve.org/CVERecord?id=CVE-2026-143633)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143640](https://www.cve.org/CVERecord?id=CVE-2026-143640)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143641](https://www.cve.org/CVERecord?id=CVE-2026-143641)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143643](https://www.cve.org/CVERecord?id=CVE-2026-143643)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143650](https://www.cve.org/CVERecord?id=CVE-2026-143650)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143652](https://www.cve.org/CVERecord?id=CVE-2026-143652)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143653](https://www.cve.org/CVERecord?id=CVE-2026-143653)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143660](https://www.cve.org/CVERecord?id=CVE-2026-143660)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143661](https://www.cve.org/CVERecord?id=CVE-2026-143661)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143664](https://www.cve.org/CVERecord?id=CVE-2026-143664)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143676](https://www.cve.org/CVERecord?id=CVE-2026-143676)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143679](https://www.cve.org/CVERecord?id=CVE-2026-143679)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143683](https://www.cve.org/CVERecord?id=CVE-2026-143683)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143686](https://www.cve.org/CVERecord?id=CVE-2026-143686)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143687](https://www.cve.org/CVERecord?id=CVE-2026-143687)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143689](https://www.cve.org/CVERecord?id=CVE-2026-143689)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143692](https://www.cve.org/CVERecord?id=CVE-2026-143692)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143697](https://www.cve.org/CVERecord?id=CVE-2026-143697)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143699](https://www.cve.org/CVERecord?id=CVE-2026-143699)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143700](https://www.cve.org/CVERecord?id=CVE-2026-143700)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143701](https://www.cve.org/CVERecord?id=CVE-2026-143701)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143702](https://www.cve.org/CVERecord?id=CVE-2026-143702)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143703](https://www.cve.org/CVERecord?id=CVE-2026-143703)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143715](https://www.cve.org/CVERecord?id=CVE-2026-143715)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143716](https://www.cve.org/CVERecord?id=CVE-2026-143716)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143720](https://www.cve.org/CVERecord?id=CVE-2026-143720)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143721](https://www.cve.org/CVERecord?id=CVE-2026-143721)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143738](https://www.cve.org/CVERecord?id=CVE-2026-143738)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143745](https://www.cve.org/CVERecord?id=CVE-2026-143745)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143752](https://www.cve.org/CVERecord?id=CVE-2026-143752)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143753](https://www.cve.org/CVERecord?id=CVE-2026-143753)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143759](https://www.cve.org/CVERecord?id=CVE-2026-143759)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143763](https://www.cve.org/CVERecord?id=CVE-2026-143763)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143766](https://www.cve.org/CVERecord?id=CVE-2026-143766)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143775](https://www.cve.org/CVERecord?id=CVE-2026-143775)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143783](https://www.cve.org/CVERecord?id=CVE-2026-143783)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-143784](https://www.cve.org/CVERecord?id=CVE-2026-143784)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-145915](https://www.cve.org/CVERecord?id=CVE-2026-145915)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-145923](https://www.cve.org/CVERecord?id=CVE-2026-145923)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-145924](https://www.cve.org/CVERecord?id=CVE-2026-145924)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-145925](https://www.cve.org/CVERecord?id=CVE-2026-145925)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-145926](https://www.cve.org/CVERecord?id=CVE-2026-145926)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-145927](https://www.cve.org/CVERecord?id=CVE-2026-145927)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-145930](https://www.cve.org/CVERecord?id=CVE-2026-145930)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-145931](https://www.cve.org/CVERecord?id=CVE-2026-145931)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-145947](https://www.cve.org/CVERecord?id=CVE-2026-145947)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-145948](https://www.cve.org/CVERecord?id=CVE-2026-145948)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-145955](https://www.cve.org/CVERecord?id=CVE-2026-145955)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-145956](https://www.cve.org/CVERecord?id=CVE-2026-145956)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-145971](https://www.cve.org/CVERecord?id=CVE-2026-145971)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-145978](https://www.cve.org/CVERecord?id=CVE-2026-145978)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-145980](https://www.cve.org/CVERecord?id=CVE-2026-145980)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-145983](https://www.cve.org/CVERecord?id=CVE-2026-145983)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-145988](https://www.cve.org/CVERecord?id=CVE-2026-145988)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-145992](https://www.cve.org/CVERecord?id=CVE-2026-145992)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-145993](https://www.cve.org/CVERecord?id=CVE-2026-145993)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-145994](https://www.cve.org/CVERecord?id=CVE-2026-145994)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-145995](https://www.cve.org/CVERecord?id=CVE-2026-145995)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-145996](https://www.cve.org/CVERecord?id=CVE-2026-145996)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-145997](https://www.cve.org/CVERecord?id=CVE-2026-145997)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-145998](https://www.cve.org/CVERecord?id=CVE-2026-145998)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-145999](https://www.cve.org/CVERecord?id=CVE-2026-145999)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146000](https://www.cve.org/CVERecord?id=CVE-2026-146000)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146001](https://www.cve.org/CVERecord?id=CVE-2026-146001)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146002](https://www.cve.org/CVERecord?id=CVE-2026-146002)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146003](https://www.cve.org/CVERecord?id=CVE-2026-146003)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146004](https://www.cve.org/CVERecord?id=CVE-2026-146004)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146006](https://www.cve.org/CVERecord?id=CVE-2026-146006)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146008](https://www.cve.org/CVERecord?id=CVE-2026-146008)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146010](https://www.cve.org/CVERecord?id=CVE-2026-146010)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146011](https://www.cve.org/CVERecord?id=CVE-2026-146011)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146012](https://www.cve.org/CVERecord?id=CVE-2026-146012)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146013](https://www.cve.org/CVERecord?id=CVE-2026-146013)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146014](https://www.cve.org/CVERecord?id=CVE-2026-146014)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146015](https://www.cve.org/CVERecord?id=CVE-2026-146015)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146016](https://www.cve.org/CVERecord?id=CVE-2026-146016)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146017](https://www.cve.org/CVERecord?id=CVE-2026-146017)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146018](https://www.cve.org/CVERecord?id=CVE-2026-146018)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146020](https://www.cve.org/CVERecord?id=CVE-2026-146020)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146021](https://www.cve.org/CVERecord?id=CVE-2026-146021)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146026](https://www.cve.org/CVERecord?id=CVE-2026-146026)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146027](https://www.cve.org/CVERecord?id=CVE-2026-146027)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146028](https://www.cve.org/CVERecord?id=CVE-2026-146028)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146032](https://www.cve.org/CVERecord?id=CVE-2026-146032)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146033](https://www.cve.org/CVERecord?id=CVE-2026-146033)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146034](https://www.cve.org/CVERecord?id=CVE-2026-146034)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146035](https://www.cve.org/CVERecord?id=CVE-2026-146035)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146044](https://www.cve.org/CVERecord?id=CVE-2026-146044)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146046](https://www.cve.org/CVERecord?id=CVE-2026-146046)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146047](https://www.cve.org/CVERecord?id=CVE-2026-146047)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146048](https://www.cve.org/CVERecord?id=CVE-2026-146048)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146050](https://www.cve.org/CVERecord?id=CVE-2026-146050)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146053](https://www.cve.org/CVERecord?id=CVE-2026-146053)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146054](https://www.cve.org/CVERecord?id=CVE-2026-146054)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146057](https://www.cve.org/CVERecord?id=CVE-2026-146057)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146062](https://www.cve.org/CVERecord?id=CVE-2026-146062)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146064](https://www.cve.org/CVERecord?id=CVE-2026-146064)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146065](https://www.cve.org/CVERecord?id=CVE-2026-146065)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146066](https://www.cve.org/CVERecord?id=CVE-2026-146066)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146068](https://www.cve.org/CVERecord?id=CVE-2026-146068)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146069](https://www.cve.org/CVERecord?id=CVE-2026-146069)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146070](https://www.cve.org/CVERecord?id=CVE-2026-146070)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146071](https://www.cve.org/CVERecord?id=CVE-2026-146071)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146072](https://www.cve.org/CVERecord?id=CVE-2026-146072)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146074](https://www.cve.org/CVERecord?id=CVE-2026-146074)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146075](https://www.cve.org/CVERecord?id=CVE-2026-146075)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146077](https://www.cve.org/CVERecord?id=CVE-2026-146077)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146079](https://www.cve.org/CVERecord?id=CVE-2026-146079)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146082](https://www.cve.org/CVERecord?id=CVE-2026-146082)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146084](https://www.cve.org/CVERecord?id=CVE-2026-146084)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146086](https://www.cve.org/CVERecord?id=CVE-2026-146086)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146087](https://www.cve.org/CVERecord?id=CVE-2026-146087)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146088](https://www.cve.org/CVERecord?id=CVE-2026-146088)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146089](https://www.cve.org/CVERecord?id=CVE-2026-146089)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146090](https://www.cve.org/CVERecord?id=CVE-2026-146090)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146091](https://www.cve.org/CVERecord?id=CVE-2026-146091)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146092](https://www.cve.org/CVERecord?id=CVE-2026-146092)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146093](https://www.cve.org/CVERecord?id=CVE-2026-146093)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146095](https://www.cve.org/CVERecord?id=CVE-2026-146095)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146098](https://www.cve.org/CVERecord?id=CVE-2026-146098)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146099](https://www.cve.org/CVERecord?id=CVE-2026-146099)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146100](https://www.cve.org/CVERecord?id=CVE-2026-146100)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146102](https://www.cve.org/CVERecord?id=CVE-2026-146102)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146103](https://www.cve.org/CVERecord?id=CVE-2026-146103)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146104](https://www.cve.org/CVERecord?id=CVE-2026-146104)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146105](https://www.cve.org/CVERecord?id=CVE-2026-146105)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146106](https://www.cve.org/CVERecord?id=CVE-2026-146106)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146107](https://www.cve.org/CVERecord?id=CVE-2026-146107)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146108](https://www.cve.org/CVERecord?id=CVE-2026-146108)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146109](https://www.cve.org/CVERecord?id=CVE-2026-146109)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146110](https://www.cve.org/CVERecord?id=CVE-2026-146110)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146111](https://www.cve.org/CVERecord?id=CVE-2026-146111)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146112](https://www.cve.org/CVERecord?id=CVE-2026-146112)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146113](https://www.cve.org/CVERecord?id=CVE-2026-146113)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146114](https://www.cve.org/CVERecord?id=CVE-2026-146114)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146117](https://www.cve.org/CVERecord?id=CVE-2026-146117)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146118](https://www.cve.org/CVERecord?id=CVE-2026-146118)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146119](https://www.cve.org/CVERecord?id=CVE-2026-146119)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146121](https://www.cve.org/CVERecord?id=CVE-2026-146121)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146122](https://www.cve.org/CVERecord?id=CVE-2026-146122)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146123](https://www.cve.org/CVERecord?id=CVE-2026-146123)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146124](https://www.cve.org/CVERecord?id=CVE-2026-146124)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146125](https://www.cve.org/CVERecord?id=CVE-2026-146125)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146126](https://www.cve.org/CVERecord?id=CVE-2026-146126)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146127](https://www.cve.org/CVERecord?id=CVE-2026-146127)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146129](https://www.cve.org/CVERecord?id=CVE-2026-146129)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146130](https://www.cve.org/CVERecord?id=CVE-2026-146130)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146131](https://www.cve.org/CVERecord?id=CVE-2026-146131)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146132](https://www.cve.org/CVERecord?id=CVE-2026-146132)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146133](https://www.cve.org/CVERecord?id=CVE-2026-146133)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146135](https://www.cve.org/CVERecord?id=CVE-2026-146135)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146137](https://www.cve.org/CVERecord?id=CVE-2026-146137)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146139](https://www.cve.org/CVERecord?id=CVE-2026-146139)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146140](https://www.cve.org/CVERecord?id=CVE-2026-146140)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146141](https://www.cve.org/CVERecord?id=CVE-2026-146141)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146142](https://www.cve.org/CVERecord?id=CVE-2026-146142)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146145](https://www.cve.org/CVERecord?id=CVE-2026-146145)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146146](https://www.cve.org/CVERecord?id=CVE-2026-146146)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146148](https://www.cve.org/CVERecord?id=CVE-2026-146148)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146149](https://www.cve.org/CVERecord?id=CVE-2026-146149)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146150](https://www.cve.org/CVERecord?id=CVE-2026-146150)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146152](https://www.cve.org/CVERecord?id=CVE-2026-146152)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146153](https://www.cve.org/CVERecord?id=CVE-2026-146153)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146157](https://www.cve.org/CVERecord?id=CVE-2026-146157)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146159](https://www.cve.org/CVERecord?id=CVE-2026-146159)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146161](https://www.cve.org/CVERecord?id=CVE-2026-146161)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146162](https://www.cve.org/CVERecord?id=CVE-2026-146162)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146164](https://www.cve.org/CVERecord?id=CVE-2026-146164)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146165](https://www.cve.org/CVERecord?id=CVE-2026-146165)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146166](https://www.cve.org/CVERecord?id=CVE-2026-146166)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146170](https://www.cve.org/CVERecord?id=CVE-2026-146170)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146174](https://www.cve.org/CVERecord?id=CVE-2026-146174)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146175](https://www.cve.org/CVERecord?id=CVE-2026-146175)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146176](https://www.cve.org/CVERecord?id=CVE-2026-146176)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146177](https://www.cve.org/CVERecord?id=CVE-2026-146177)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146188](https://www.cve.org/CVERecord?id=CVE-2026-146188)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146190](https://www.cve.org/CVERecord?id=CVE-2026-146190)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146195](https://www.cve.org/CVERecord?id=CVE-2026-146195)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146197](https://www.cve.org/CVERecord?id=CVE-2026-146197)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146198](https://www.cve.org/CVERecord?id=CVE-2026-146198)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146199](https://www.cve.org/CVERecord?id=CVE-2026-146199)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146200](https://www.cve.org/CVERecord?id=CVE-2026-146200)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146201](https://www.cve.org/CVERecord?id=CVE-2026-146201)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146202](https://www.cve.org/CVERecord?id=CVE-2026-146202)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146203](https://www.cve.org/CVERecord?id=CVE-2026-146203)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146204](https://www.cve.org/CVERecord?id=CVE-2026-146204)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146205](https://www.cve.org/CVERecord?id=CVE-2026-146205)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146206](https://www.cve.org/CVERecord?id=CVE-2026-146206)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146209](https://www.cve.org/CVERecord?id=CVE-2026-146209)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146210](https://www.cve.org/CVERecord?id=CVE-2026-146210)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146213](https://www.cve.org/CVERecord?id=CVE-2026-146213)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146215](https://www.cve.org/CVERecord?id=CVE-2026-146215)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146216](https://www.cve.org/CVERecord?id=CVE-2026-146216)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146218](https://www.cve.org/CVERecord?id=CVE-2026-146218)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146220](https://www.cve.org/CVERecord?id=CVE-2026-146220)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146221](https://www.cve.org/CVERecord?id=CVE-2026-146221)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146222](https://www.cve.org/CVERecord?id=CVE-2026-146222)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146223](https://www.cve.org/CVERecord?id=CVE-2026-146223)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146224](https://www.cve.org/CVERecord?id=CVE-2026-146224)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146225](https://www.cve.org/CVERecord?id=CVE-2026-146225)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146226](https://www.cve.org/CVERecord?id=CVE-2026-146226)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146227](https://www.cve.org/CVERecord?id=CVE-2026-146227)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146229](https://www.cve.org/CVERecord?id=CVE-2026-146229)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146230](https://www.cve.org/CVERecord?id=CVE-2026-146230)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146231](https://www.cve.org/CVERecord?id=CVE-2026-146231)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146232](https://www.cve.org/CVERecord?id=CVE-2026-146232)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146233](https://www.cve.org/CVERecord?id=CVE-2026-146233)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146234](https://www.cve.org/CVERecord?id=CVE-2026-146234)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146236](https://www.cve.org/CVERecord?id=CVE-2026-146236)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146237](https://www.cve.org/CVERecord?id=CVE-2026-146237)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146238](https://www.cve.org/CVERecord?id=CVE-2026-146238)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146239](https://www.cve.org/CVERecord?id=CVE-2026-146239)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146240](https://www.cve.org/CVERecord?id=CVE-2026-146240)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146241](https://www.cve.org/CVERecord?id=CVE-2026-146241)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** bookworm
+ **Package Version :** linux-6.12 6.12.122-1~deb12u1
+ **Type :** DLA
+
+------------------------------
+
 **2026-12-22** - **[DLA-5005-1](https://security-tracker.debian.org/tracker/DLA-5005-1)** - network-manager-sstp
 
 **CVE(s) :**
@@ -16,8 +609,6 @@
 **CVE(s) :**
 - **[CVE-2026-129497](https://www.cve.org/CVERecord?id=CVE-2026-129497)** : **Severity: Unknown** (Score: N/A)
 
-- **[CVE-2026-129498](https://www.cve.org/CVERecord?id=CVE-2026-129498)** : **Severity: Unknown** (Score: N/A)
-
 - **[CVE-2026-129499](https://www.cve.org/CVERecord?id=CVE-2026-129499)** : **Severity: Unknown** (Score: N/A)
 
 - **[CVE-2026-135672](https://www.cve.org/CVERecord?id=CVE-2026-135672)** : **Severity: Unknown** (Score: N/A)
@@ -25,6 +616,8 @@
 - **[CVE-2026-135680](https://www.cve.org/CVERecord?id=CVE-2026-135680)** : **Severity: Unknown** (Score: N/A)
 
 - **[CVE-2026-156971](https://www.cve.org/CVERecord?id=CVE-2026-156971)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-156972](https://www.cve.org/CVERecord?id=CVE-2026-156972)** : **Severity: Unknown** (Score: N/A)
 
 - **[CVE-2026-156973](https://www.cve.org/CVERecord?id=CVE-2026-156973)** : **Severity: Unknown** (Score: N/A)
 
@@ -43,8 +636,6 @@
 - **[CVE-2026-156980](https://www.cve.org/CVERecord?id=CVE-2026-156980)** : **Severity: Unknown** (Score: N/A)
 
 - **[CVE-2026-156981](https://www.cve.org/CVERecord?id=CVE-2026-156981)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-156982](https://www.cve.org/CVERecord?id=CVE-2026-156982)** : **Severity: Unknown** (Score: N/A)
 
 - **[CVE-2026-156983](https://www.cve.org/CVERecord?id=CVE-2026-156983)** : **Severity: Unknown** (Score: N/A)
 
@@ -68,6 +659,8 @@
 - **[CVE-2026-135680](https://www.cve.org/CVERecord?id=CVE-2026-135680)** : **Severity: Unknown** (Score: N/A)
 
 - **[CVE-2026-156971](https://www.cve.org/CVERecord?id=CVE-2026-156971)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-156972](https://www.cve.org/CVERecord?id=CVE-2026-156972)** : **Severity: Unknown** (Score: N/A)
 
 - **[CVE-2026-156973](https://www.cve.org/CVERecord?id=CVE-2026-156973)** : **Severity: Unknown** (Score: N/A)
 
