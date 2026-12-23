@@ -1,5 +1,39 @@
 # Debian Security Advisories (DSA & DLA) - for the last 14 days
 
+**2026-12-23** - **[DLA-5008-1](https://security-tracker.debian.org/tracker/DLA-5008-1)** - sssd
+
+**CVE(s) :**
+- **[CVE-2025-11561](https://www.cve.org/CVERecord?id=CVE-2025-11561)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-12610](https://www.cve.org/CVERecord?id=CVE-2026-12610)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-14474](https://www.cve.org/CVERecord?id=CVE-2026-14474)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-14476](https://www.cve.org/CVERecord?id=CVE-2026-14476)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-68742](https://www.cve.org/CVERecord?id=CVE-2026-68742)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-68743](https://www.cve.org/CVERecord?id=CVE-2026-68743)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-68744](https://www.cve.org/CVERecord?id=CVE-2026-68744)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** bookworm
+ **Package Version :** sssd 2.8.2-4+deb12u2
+ **Type :** DLA
+
+------------------------------
+
+**2026-12-23** - **[DLA-5007-1](https://security-tracker.debian.org/tracker/DLA-5007-1)** - python-eventlet
+
+**CVE(s) :**
+- **[CVE-2025-58068](https://www.cve.org/CVERecord?id=CVE-2025-58068)** : 🟠 **Severity: Medium** (Score: 6.3)
+
+**Debian Version :** bookworm
+ **Package Version :** python-eventlet 0.33.1-4+deb12u1
+ **Type :** DLA
+
+------------------------------
+
 **2026-12-23** - **[DLA-5006-1](https://security-tracker.debian.org/tracker/DLA-5006-1)** - linux-6.12
 
 **CVE(s) :**
