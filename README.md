@@ -1,5 +1,31 @@
 # Debian Security Advisories (DSA & DLA) - for the last 14 days
 
+**2026-12-24** - **[DLA-5010-1](https://security-tracker.debian.org/tracker/DLA-5010-1)** - c-ares
+
+**CVE(s) :**
+- **[CVE-2024-25629](https://www.cve.org/CVERecord?id=CVE-2024-25629)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** bookworm
+ **Package Version :** c-ares 1.18.1-3+deb12u1
+ **Type :** DLA
+
+------------------------------
+
+**2026-12-24** - **[DLA-5009-1](https://security-tracker.debian.org/tracker/DLA-5009-1)** - ruby-rack
+
+**CVE(s) :**
+- **[CVE-2026-125108](https://www.cve.org/CVERecord?id=CVE-2026-125108)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-125110](https://www.cve.org/CVERecord?id=CVE-2026-125110)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-125111](https://www.cve.org/CVERecord?id=CVE-2026-125111)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** bookworm
+ **Package Version :** ruby-rack 2.2.22-0+deb12u3
+ **Type :** DLA
+
+------------------------------
+
 **2026-12-24** - **[DSA-6732-1](https://security-tracker.debian.org/tracker/DSA-6732-1)** - haproxy
 
 **CVE(s) :**
@@ -14,21 +40,6 @@
 **Debian Version :** trixie
  **Package Version :** haproxy 3.0.11-1+deb13u6
  **Type :** DSA
-
-------------------------------
-
-**2026-12-23** - **[DLA-5009-1](https://security-tracker.debian.org/tracker/DLA-5009-1)** - ruby-rack
-
-**CVE(s) :**
-- **[CVE-2026-125108](https://www.cve.org/CVERecord?id=CVE-2026-125108)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-125110](https://www.cve.org/CVERecord?id=CVE-2026-125110)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-125111](https://www.cve.org/CVERecord?id=CVE-2026-125111)** : **Severity: Unknown** (Score: N/A)
-
-**Debian Version :** bookworm
- **Package Version :** ruby-rack 2.2.22-0+deb12u3
- **Type :** DLA
 
 ------------------------------
 
