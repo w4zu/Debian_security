@@ -1,5 +1,22 @@
 # Debian Security Advisories (DSA & DLA) - for the last 14 days
 
+**2026-12-24** - **[DSA-6732-1](https://security-tracker.debian.org/tracker/DSA-6732-1)** - haproxy
+
+**CVE(s) :**
+- **[CVE-2026-155440](https://www.cve.org/CVERecord?id=CVE-2026-155440)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-158572](https://www.cve.org/CVERecord?id=CVE-2026-158572)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-158573](https://www.cve.org/CVERecord?id=CVE-2026-158573)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-158614](https://www.cve.org/CVERecord?id=CVE-2026-158614)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** trixie
+ **Package Version :** haproxy 3.0.11-1+deb13u6
+ **Type :** DSA
+
+------------------------------
+
 **2026-12-23** - **[DLA-5009-1](https://security-tracker.debian.org/tracker/DLA-5009-1)** - ruby-rack
 
 **CVE(s) :**
