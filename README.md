@@ -1,5 +1,18 @@
 # Debian Security Advisories (DSA & DLA) - for the last 14 days
 
+**2026-12-26** - **[DLA-5011-1](https://security-tracker.debian.org/tracker/DLA-5011-1)** - freeradius
+
+**CVE(s) :**
+- **[CVE-2026-127029](https://www.cve.org/CVERecord?id=CVE-2026-127029)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-127030](https://www.cve.org/CVERecord?id=CVE-2026-127030)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** bookworm
+ **Package Version :** freeradius 3.2.1+dfsg-4+deb12u2
+ **Type :** DLA
+
+------------------------------
+
 **2026-12-24** - **[DLA-5010-1](https://security-tracker.debian.org/tracker/DLA-5010-1)** - c-ares
 
 **CVE(s) :**
