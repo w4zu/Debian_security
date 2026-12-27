@@ -1,5 +1,22 @@
 # Debian Security Advisories (DSA & DLA) - for the last 14 days
 
+**2026-12-27** - **[DSA-6733-1](https://security-tracker.debian.org/tracker/DSA-6733-1)** - emacs
+
+**CVE(s) :**
+- **[CVE-2026-96442](https://www.cve.org/CVERecord?id=CVE-2026-96442)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-149590](https://www.cve.org/CVERecord?id=CVE-2026-149590)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-155801](https://www.cve.org/CVERecord?id=CVE-2026-155801)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-155802](https://www.cve.org/CVERecord?id=CVE-2026-155802)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** trixie
+ **Package Version :** emacs 1:30.1+1-6+deb13u3
+ **Type :** DSA
+
+------------------------------
+
 **2026-12-26** - **[DLA-5011-1](https://security-tracker.debian.org/tracker/DLA-5011-1)** - freeradius
 
 **CVE(s) :**
