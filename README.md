@@ -1,5 +1,35 @@
 # Debian Security Advisories (DSA & DLA) - for the last 14 days
 
+**2026-12-27** - **[DLA-5013-1](https://security-tracker.debian.org/tracker/DLA-5013-1)** - ntfs-3g
+
+**CVE(s) :**
+- **[CVE-2026-156899](https://www.cve.org/CVERecord?id=CVE-2026-156899)** : 🟠 **Severity: Medium** (Score: 5.1)
+
+- **[CVE-2026-156904](https://www.cve.org/CVERecord?id=CVE-2026-156904)** : 🟠 **Severity: Medium** (Score: 5.1)
+
+- **[CVE-2026-156906](https://www.cve.org/CVERecord?id=CVE-2026-156906)** : 🔥 **Severity: High** (Score: 7.5)
+
+- **[CVE-2026-156908](https://www.cve.org/CVERecord?id=CVE-2026-156908)** : 🔥 **Severity: High** (Score: 7.5)
+
+**Debian Version :** bookworm
+ **Package Version :** ntfs-3g 1:2022.10.3-1+deb12u5
+ **Type :** DLA
+
+------------------------------
+
+**2026-12-27** - **[DLA-5012-1](https://security-tracker.debian.org/tracker/DLA-5012-1)** - connman
+
+**CVE(s) :**
+- **[CVE-2025-32366](https://www.cve.org/CVERecord?id=CVE-2025-32366)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2025-32743](https://www.cve.org/CVERecord?id=CVE-2025-32743)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** bookworm
+ **Package Version :** connman 1.41-3+deb12u1
+ **Type :** DLA
+
+------------------------------
+
 **2026-12-27** - **[DSA-6733-1](https://security-tracker.debian.org/tracker/DSA-6733-1)** - emacs
 
 **CVE(s) :**
@@ -4602,54 +4632,6 @@
 
 **Debian Version :** trixie
  **Package Version :** shadow 1:4.17.5-0+deb13u1
- **Type :** DSA
-
-------------------------------
-
-**2026-12-14** - **[DSA-6713-1](https://security-tracker.debian.org/tracker/DSA-6713-1)** - gst-plugins-bad1.0
-
-**CVE(s) :**
-- **[CVE-2026-14935](https://www.cve.org/CVERecord?id=CVE-2026-14935)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-53702](https://www.cve.org/CVERecord?id=CVE-2026-53702)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-59691](https://www.cve.org/CVERecord?id=CVE-2026-59691)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-59692](https://www.cve.org/CVERecord?id=CVE-2026-59692)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-119727](https://www.cve.org/CVERecord?id=CVE-2026-119727)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-119728](https://www.cve.org/CVERecord?id=CVE-2026-119728)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-119729](https://www.cve.org/CVERecord?id=CVE-2026-119729)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-119777](https://www.cve.org/CVERecord?id=CVE-2026-119777)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-121259](https://www.cve.org/CVERecord?id=CVE-2026-121259)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-121601](https://www.cve.org/CVERecord?id=CVE-2026-121601)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-121611](https://www.cve.org/CVERecord?id=CVE-2026-121611)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-125706](https://www.cve.org/CVERecord?id=CVE-2026-125706)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-125707](https://www.cve.org/CVERecord?id=CVE-2026-125707)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-125734](https://www.cve.org/CVERecord?id=CVE-2026-125734)** : **Severity: Unknown** (Score: N/A)
-
-**Debian Version :** trixie
- **Package Version :** gst-plugins-bad1.0 1.26.2-3+deb13u4
- **Type :** DSA
-
-------------------------------
-
-**2026-12-14** - **[DSA-6712-1](https://security-tracker.debian.org/tracker/DSA-6712-1)** - network-manager-sstp
-
-**CVE(s) :**
-- **[CVE-2026-91838](https://www.cve.org/CVERecord?id=CVE-2026-91838)** : **Severity: Unknown** (Score: N/A)
-
-**Debian Version :** trixie
- **Package Version :** network-manager-sstp 1.3.2-1+deb13u1
  **Type :** DSA
 
 ------------------------------
