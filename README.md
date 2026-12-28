@@ -1,5 +1,30 @@
 # Debian Security Advisories (DSA & DLA) - for the last 14 days
 
+**2026-12-28** - **[DLA-5014-1](https://security-tracker.debian.org/tracker/DLA-5014-1)** - docker.io
+
+**CVE(s) :**
+- **[CVE-2024-24557](https://www.cve.org/CVERecord?id=CVE-2024-24557)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2024-29018](https://www.cve.org/CVERecord?id=CVE-2024-29018)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2024-32473](https://www.cve.org/CVERecord?id=CVE-2024-32473)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2024-36621](https://www.cve.org/CVERecord?id=CVE-2024-36621)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2024-36623](https://www.cve.org/CVERecord?id=CVE-2024-36623)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-33747](https://www.cve.org/CVERecord?id=CVE-2026-33747)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-33997](https://www.cve.org/CVERecord?id=CVE-2026-33997)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-34040](https://www.cve.org/CVERecord?id=CVE-2026-34040)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** bookworm
+ **Package Version :** docker.io 20.10.24+dfsg1-1+deb12u2
+ **Type :** DLA
+
+------------------------------
+
 **2026-12-27** - **[DLA-5013-1](https://security-tracker.debian.org/tracker/DLA-5013-1)** - ntfs-3g
 
 **CVE(s) :**
