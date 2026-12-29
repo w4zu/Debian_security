@@ -1,5 +1,56 @@
 # Debian Security Advisories (DSA & DLA) - for the last 14 days
 
+**2026-12-29** - **[DSA-6736-1](https://security-tracker.debian.org/tracker/DSA-6736-1)** - xen
+
+**CVE(s) :**
+- **[CVE-2024-21963](https://www.cve.org/CVERecord?id=CVE-2024-21963)** : 🟠 **Severity: Medium** (Score: 6)
+
+- **[CVE-2024-36350](https://www.cve.org/CVERecord?id=CVE-2024-36350)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2024-36357](https://www.cve.org/CVERecord?id=CVE-2024-36357)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-0004](https://www.cve.org/CVERecord?id=CVE-2026-0004)** : 🟠 **Severity: Medium** (Score: 5.7)
+
+- **[CVE-2026-119781](https://www.cve.org/CVERecord?id=CVE-2026-119781)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-119782](https://www.cve.org/CVERecord?id=CVE-2026-119782)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-119783](https://www.cve.org/CVERecord?id=CVE-2026-119783)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-119784](https://www.cve.org/CVERecord?id=CVE-2026-119784)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-119786](https://www.cve.org/CVERecord?id=CVE-2026-119786)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-119787](https://www.cve.org/CVERecord?id=CVE-2026-119787)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-119788](https://www.cve.org/CVERecord?id=CVE-2026-119788)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-142560](https://www.cve.org/CVERecord?id=CVE-2026-142560)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-142561](https://www.cve.org/CVERecord?id=CVE-2026-142561)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-142562](https://www.cve.org/CVERecord?id=CVE-2026-142562)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-142563](https://www.cve.org/CVERecord?id=CVE-2026-142563)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-142564](https://www.cve.org/CVERecord?id=CVE-2026-142564)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-142565](https://www.cve.org/CVERecord?id=CVE-2026-142565)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-142566](https://www.cve.org/CVERecord?id=CVE-2026-142566)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-142567](https://www.cve.org/CVERecord?id=CVE-2026-142567)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-142568](https://www.cve.org/CVERecord?id=CVE-2026-142568)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-142569](https://www.cve.org/CVERecord?id=CVE-2026-142569)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** trixie
+ **Package Version :** xen 4.20.5+48-g22126b6311-0+deb13u1
+ **Type :** DSA
+
+------------------------------
+
 **2026-12-28** - **[DLA-5015-1](https://security-tracker.debian.org/tracker/DLA-5015-1)** - imagemagick
 
 **CVE(s) :**
