@@ -1,5 +1,24 @@
 # Debian Security Advisories (DSA & DLA) - for the last 14 days
 
+**2026-12-31** - **[DLA-5020-1](https://security-tracker.debian.org/tracker/DLA-5020-1)** - wpa
+
+**CVE(s) :**
+- **[CVE-2026-78807](https://www.cve.org/CVERecord?id=CVE-2026-78807)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-149800](https://www.cve.org/CVERecord?id=CVE-2026-149800)** : 🔥 **Severity: High** (Score: 7.1)
+
+- **[CVE-2026-156772](https://www.cve.org/CVERecord?id=CVE-2026-156772)** : 🟠 **Severity: Medium** (Score: 5.3)
+
+- **[CVE-2026-156775](https://www.cve.org/CVERecord?id=CVE-2026-156775)** : 🟠 **Severity: Medium** (Score: 5.3)
+
+- **[CVE-2026-156776](https://www.cve.org/CVERecord?id=CVE-2026-156776)** : 🔥 **Severity: High** (Score: 7)
+
+**Debian Version :** bookworm
+ **Package Version :** wpa 2:2.10-12+deb12u4
+ **Type :** DLA
+
+------------------------------
+
 **2026-12-30** - **[DLA-5019-1](https://security-tracker.debian.org/tracker/DLA-5019-1)** - linux
 
 **CVE(s) :**
