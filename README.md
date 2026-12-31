@@ -1,5 +1,67 @@
 # Debian Security Advisories (DSA & DLA) - for the last 14 days
 
+**2026-12-31** - **[DLA-5022-1](https://security-tracker.debian.org/tracker/DLA-5022-1)** - python-django
+
+**CVE(s) :**
+- **[CVE-2026-119642](https://www.cve.org/CVERecord?id=CVE-2026-119642)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-125673](https://www.cve.org/CVERecord?id=CVE-2026-125673)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-127929](https://www.cve.org/CVERecord?id=CVE-2026-127929)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-132092](https://www.cve.org/CVERecord?id=CVE-2026-132092)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** bookworm
+ **Package Version :** python-django 3:3.2.25-0+deb12u8
+ **Type :** DLA
+
+------------------------------
+
+**2026-12-31** - **[DLA-5021-1](https://security-tracker.debian.org/tracker/DLA-5021-1)** - linux
+
+**CVE(s) :**
+- **[CVE-2026-146253](https://www.cve.org/CVERecord?id=CVE-2026-146253)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-146366](https://www.cve.org/CVERecord?id=CVE-2026-146366)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-157800](https://www.cve.org/CVERecord?id=CVE-2026-157800)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-157801](https://www.cve.org/CVERecord?id=CVE-2026-157801)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-157802](https://www.cve.org/CVERecord?id=CVE-2026-157802)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-157814](https://www.cve.org/CVERecord?id=CVE-2026-157814)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-157825](https://www.cve.org/CVERecord?id=CVE-2026-157825)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-157826](https://www.cve.org/CVERecord?id=CVE-2026-157826)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-157827](https://www.cve.org/CVERecord?id=CVE-2026-157827)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-157833](https://www.cve.org/CVERecord?id=CVE-2026-157833)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-157834](https://www.cve.org/CVERecord?id=CVE-2026-157834)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-157835](https://www.cve.org/CVERecord?id=CVE-2026-157835)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-157836](https://www.cve.org/CVERecord?id=CVE-2026-157836)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-157837](https://www.cve.org/CVERecord?id=CVE-2026-157837)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-157838](https://www.cve.org/CVERecord?id=CVE-2026-157838)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-157841](https://www.cve.org/CVERecord?id=CVE-2026-157841)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-161603](https://www.cve.org/CVERecord?id=CVE-2026-161603)** : **Severity: Unknown** (Score: N/A)
+
+- **[CVE-2026-161604](https://www.cve.org/CVERecord?id=CVE-2026-161604)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** bookworm
+ **Package Version :** linux 6.1.197-1
+ **Type :** DLA
+
+------------------------------
+
 **2026-12-31** - **[DLA-5020-1](https://security-tracker.debian.org/tracker/DLA-5020-1)** - wpa
 
 **CVE(s) :**
