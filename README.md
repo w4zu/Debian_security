@@ -1,5 +1,29 @@
 # Debian Security Advisories (DSA & DLA) - for the last 14 days
 
+**2027-01-02** - **[DLA-5024-1](https://security-tracker.debian.org/tracker/DLA-5024-1)** - talloc
+
+**CVE(s) :**
+- **[CVE-2026-151236](https://www.cve.org/CVERecord?id=CVE-2026-151236)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** bookworm
+ **Package Version :** talloc 2.4.0-f2+deb12u1 	[bookworm] - samba 2:4.17.12+dfsg-0+deb12u6
+ **Type :** DLA
+
+------------------------------
+
+**2027-01-02** - **[DSA-6744-1](https://security-tracker.debian.org/tracker/DSA-6744-1)** - libimage-exiftool-perl
+
+**CVE(s) :**
+- **[CVE-2026-7580](https://www.cve.org/CVERecord?id=CVE-2026-7580)** : 🟠 **Severity: Medium** (Score: 4.8)
+
+- **[CVE-2026-151084](https://www.cve.org/CVERecord?id=CVE-2026-151084)** : **Severity: Unknown** (Score: N/A)
+
+**Debian Version :** trixie
+ **Package Version :** libimage-exiftool-perl 13.25+dfsg-1+deb13u1
+ **Type :** DSA
+
+------------------------------
+
 **2027-01-01** - **[DSA-6743-1](https://security-tracker.debian.org/tracker/DSA-6743-1)** - linux
 
 **CVE(s) :**
@@ -2672,8 +2696,6 @@
 - **[CVE-2026-146174](https://www.cve.org/CVERecord?id=CVE-2026-146174)** : **Severity: Unknown** (Score: N/A)
 
 - **[CVE-2026-146175](https://www.cve.org/CVERecord?id=CVE-2026-146175)** : **Severity: Unknown** (Score: N/A)
-
-- **[CVE-2026-146176](https://www.cve.org/CVERecord?id=CVE-2026-146176)** : **Severity: Unknown** (Score: N/A)
 
 - **[CVE-2026-146177](https://www.cve.org/CVERecord?id=CVE-2026-146177)** : **Severity: Unknown** (Score: N/A)
 
